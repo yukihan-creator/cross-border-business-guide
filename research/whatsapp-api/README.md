@@ -4,9 +4,10 @@
 
 ## What are you deciding?
 
+- **Do we need a BSP?** [Compare direct Cloud API access, BSPs and CRM integrations](access/index.md) based on where agents reply and who maintains the connection.
 - **Which platform fits our sales and support teams?** [Compare six WhatsApp API providers](providers/index.md) by onboarding, shared inbox and ecommerce workflows.
 - **What will we pay each month?** [Estimate WhatsApp Business API costs](pricing/index.md) by market, message type and provider fees.
 
 ## Suggested reading order
 
-[Provider comparison](providers/index.md) → [Pricing and cost analysis](pricing/index.md)
+[Cloud API vs. BSP](access/index.md) → [Provider comparison](providers/index.md) → [Pricing and cost analysis](pricing/index.md)
