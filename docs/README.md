@@ -9,7 +9,7 @@ Start with the job your team needs to complete. Each page includes a test you ca
 | Connect a number | [WhatsApp API setup](whatsapp-api.md) · [App Coexistence](whatsapp-coexistence.md) · [Provider changes](whatsapp-migration.md) |
 | Review charges | [Check an invoice](whatsapp-pricing.md) · [Provider fees](../data/whatsapp-bsp-pricing.csv) |
 | Run a campaign | [Customer segmentation](customer-segmentation.md) · [Broadcasts](whatsapp-broadcast.md) |
-| Coordinate a shared team | [Multiple numbers](multi-number.md) · [Multilingual replies](multilingual-support.md) · [AI handoff](ai-agent.md) |
+| Coordinate a shared team | [Shared inbox](shared-inbox.md) · [Multiple numbers](multi-number.md) · [Multilingual replies](multilingual-support.md) · [AI handoff](ai-agent.md) |
 | Protect brand boundaries | [Separate brands](multi-brand.md) · [Team permissions](team-permissions.md) |
 | Connect business systems | [CRM integration](crm-integration.md) · [Advertising attribution](ad-attribution.md) |
 
