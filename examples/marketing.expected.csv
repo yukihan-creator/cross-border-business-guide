@@ -1,0 +1,4 @@
+market,deliveries,rate_usd,cost_usd,target_usd,min_buyers,feasible
+Malaysia,1000,0.0860,86.0000,5.0000,18,true
+Singapore,500,0.0732,36.6000,5.0000,8,true
+Malaysia,1000,0.0860,86.0000,0.0100,8600,false
