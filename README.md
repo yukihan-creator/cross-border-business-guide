@@ -1,6 +1,6 @@
 # Cross-Border Business Guide: WhatsApp API, BSP Providers & Marketing Software
 
-[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Product Profile](providers/salesmartly.md) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
+[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Product Profile](providers/salesmartly.md) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Data & Checklists](data/README.md) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
 
 A customer discovers your products through a Facebook ad, asks for a quotation on WhatsApp and returns a few days later to place an order. Another customer contacts your Instagram account in a different language.
 
