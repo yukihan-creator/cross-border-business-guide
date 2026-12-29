@@ -30,7 +30,7 @@ summary: Choose the right signup process for your number, prepare your Meta busi
 - **Account details.** If you already have a WhatsApp Business Account (WABA), record its ID, the phone number and the current provider. A WABA manages business assets such as numbers and templates.
 - **Billing and permissions.** Identify who pays the messaging charges, who can manage the number and which agents need access.
 
-Phone verification confirms control of a number. Meta business verification checks the organization. Neither step guarantees a verified badge.
+Phone verification confirms control of a number. Meta business verification checks the organization. Neither step guarantees a verified badge. [Check which verification process applies to your number](../verification/index.md).
 
 ## How do you register without a developer?
 
