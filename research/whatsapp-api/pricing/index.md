@@ -25,7 +25,7 @@ summary: Understand WhatsApp Business API pricing rules, free messaging allowanc
 
 For example, delivering 10,000 marketing messages to Malaysian customers costs $860 in Meta messaging fees. A business delivering 10,000 messages across marketing, order notifications and customer service could pay $270 under the message mix calculated below.
 
-The difference comes from message categories, recipient markets and applicable free allowances.
+The difference comes from message categories, recipient markets and applicable free allowances. [Compare January 2027 marketing rates in 12 markets (CSV)](../../../data/whatsapp-marketing-2027-01.csv).
 
 ## How Does WhatsApp Business API Pricing Work?
 
