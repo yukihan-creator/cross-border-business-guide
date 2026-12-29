@@ -10,4 +10,4 @@
 
 ## Suggested reading order
 
-[Cloud API vs. BSP](access/index.md) → [Signup options by number](application-options/index.md) → [API platform comparison](providers/index.md) → [BSP billing and support](bsp-providers/index.md) → [Pricing and cost analysis](pricing/index.md)
+[Cloud API vs. BSP](access/index.md) → [Signup options by number](application-options/index.md) → [API platform comparison](providers/index.md) → [BSP billing and support](bsp-providers/index.md) → [Pricing and cost analysis](pricing/index.md) → [OBA and Meta Verified](verification/index.md)
