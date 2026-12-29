@@ -45,7 +45,7 @@ Compare the same number of agents, phone numbers and messages by destination and
 
 A useful first-year estimate is **one-time setup costs + 12 × average monthly operating costs**. Count engineering time even when an existing team does the work.
 
-[Compare six WhatsApp API providers](../providers/index.md) → [Estimate WhatsApp Business API costs](../pricing/index.md)
+[Compare six WhatsApp API providers](../providers/index.md) → [Compare BSP billing and support](../bsp-providers/index.md) → [Estimate WhatsApp Business API costs](../pricing/index.md)
 
 ## Sources and scope
 
