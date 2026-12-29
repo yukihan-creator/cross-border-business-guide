@@ -14,7 +14,7 @@ summary: Estimate the cost of 1,000 billable WhatsApp marketing messages in 12 m
 
 **How much does it cost to send 1,000 WhatsApp marketing messages?** At the USD list rates announced for January 1, 2027, 1,000 billable deliveries cost **$86 in Malaysia, $73.20 in Singapore and $32.70 in Indonesia**. To keep messaging spend at or below $5 per qualified inquiry, those campaigns need at least 18, 15 and 7 qualified buyers, respectively.
 
-These are budget thresholds. Actual response rates depend on your audience, offer and follow-up.
+[Download the 12-market WhatsApp marketing rates and inquiry targets (CSV)](../../../data/whatsapp-marketing-2027-01.csv). These are budget thresholds. Actual response rates depend on your audience, offer and follow-up.
 
 ## How many qualified inquiries do you need?
 
