@@ -157,7 +157,7 @@ Assume a five-person ecommerce team manages one WhatsApp number and serves Malay
 | Message Category | Delivered | Billable | Rate | Monthly Cost |
 |---|---:|---:|---:|---:|
 | Marketing | 2,000 | 2,000 | $0.0860 | $172 |
-| Utility | 5,000 | 5,000 | $0.0140 | $70 |
+WhatsApp Business Solution Providers (BSPs) may charge message processing fees, monthly number licenses, software subscriptions or a combination of these. [Compare BSP fees by billing unit (CSV)](../../../data/whatsapp-bsp-pricing.csv).
 | Service | 3,000 | 2,000 | $0.0140 | $28 |
 | Total | 10,000 | 9,000 | — | $270 |
 
