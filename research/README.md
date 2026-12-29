@@ -6,7 +6,7 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 ## [WhatsApp API & BSPs](whatsapp-api/README.md)
 
-**Business decisions** · [Choosing a WhatsApp API setup](whatsapp-api/index.md) · [Estimating monthly messaging costs](whatsapp-api/pricing/index.md)
+**Business decisions** · [Choosing a WhatsApp API setup](whatsapp-api/index.md) · [Applying with a new or existing number](whatsapp-api/application-options/index.md) · [Estimating monthly messaging costs](whatsapp-api/pricing/index.md)
 
 Compare platform capabilities, onboarding requirements and operating costs.
 
