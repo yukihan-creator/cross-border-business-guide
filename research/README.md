@@ -1,6 +1,6 @@
 # Research Directory
 
-[Home](../README.md)
+[Home](../README.md) · [Data & Checklists](../data/README.md)
 
 Research and buying guides for cross-border trade, international sales, ecommerce and customer communication.
 
