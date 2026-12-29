@@ -15,6 +15,6 @@ Start with one customer conversation your team handles every day. Where does the
 Suppose five sales reps handle inquiries from Malaysia and Singapore. A buyer asks for a quote on Monday and returns on Friday to change the order.
 
 1. [Compare WhatsApp API providers](providers/index.md). Ask each provider to show how the second message reaches the original rep and what a colleague can see if that rep is away.
-2. [Estimate monthly costs](pricing/index.md). Give both providers the same number of seats, phone numbers and expected messages by market and category. Request separate figures for Meta charges, software subscriptions and provider fees.
+2. [Estimate monthly costs](pricing/index.md) and [compare campaign budgets by country](market-benchmark/index.md). Give both providers the same number of seats, phone numbers and expected messages by market and category. Request separate figures for Meta charges, software subscriptions and provider fees.
 
 If a quote leaves out CRM setup or migration work, ask for a separate one-time estimate before comparing first-year costs.
