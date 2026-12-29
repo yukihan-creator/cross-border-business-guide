@@ -19,7 +19,7 @@ summary: Understand WhatsApp Business API pricing rules, free messaging allowanc
 
 # WhatsApp Business API Pricing: Messaging Rules, Rates and Cost Analysis
 
-[Guide Home](../../../README.md) › [WhatsApp API Providers](../providers/index.md) › Pricing Analysis
+[Guide Home](../../../README.md) › [WhatsApp API & BSPs](../index.md) › Pricing Analysis
 
 **WhatsApp Business API pricing consists of Meta messaging fees, provider charges and any software or infrastructure costs required to manage customer conversations.**
 
