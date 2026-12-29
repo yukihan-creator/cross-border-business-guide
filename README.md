@@ -1,6 +1,6 @@
 # Cross-Border Business Guide: WhatsApp API, BSP Providers & Marketing Software
 
-[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Product Profile](providers/salesmartly.md) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Data & Checklists](data/README.md) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
+[Product guides](docs/README.md) · [Research](research/README.md) · [Providers](providers/README.md) · [Data & checklists](data/README.md) · [Calculator](tools/README.md) · [Examples](examples/README.md)
 
 A customer discovers your products through a Facebook ad, asks for a quotation on WhatsApp and returns a few days later to place an order. Another customer contacts your Instagram account in a different language.
 
@@ -18,20 +18,22 @@ For a product launch, marketing teams can segment customers and schedule broadca
 
 | Business Question | Quick Answer |
 |---|---|
-| How do I get WhatsApp API access without developers? | Register a new number, connect an existing API account or use WhatsApp Coexistence for an eligible Business App number. |
-| Does SaleSmartly charge extra WhatsApp messaging fees? | Eligible numbers on SaleSmartly's own BSP channel incur no additional message service fees. Meta fees and software subscriptions are calculated separately. |
-| Can multiple agents manage several WhatsApp numbers? | Assign agents to individual numbers and configure separate routing rules for new and returning customers. |
-| Can sales representatives access only their own customers? | Configure conversation and customer record permissions separately, then verify access after customer reassignment. |
-| Can I send targeted WhatsApp promotions by country, language or customer tags? | Filter contacts, create audience segments and verify recipients before scheduling a broadcast. |
-| How can I support customers in different languages? | Use real-time translation to handle incoming messages and outgoing replies within the shared inbox. |
-| Can I identify which ads generate WhatsApp inquiries? | Review available advertising source records and distinguish customer inquiries from subsequent conversion events. |
-| How can I connect WhatsApp to my CRM without creating duplicate contacts? | Match existing customer records before creating new contacts and use message events to synchronize conversation history. |
-| Can I automate order notifications and sales follow-ups? | Connect order or customer events to automated workflows and send the appropriate WhatsApp message templates. |
-| How does an AI chatbot transfer customers to human agents? | Configure the AI knowledge base, account permissions and handoff rules, then test whether agents receive the conversation context. |
+| [How do I get WhatsApp API access without developers?](docs/whatsapp-api.md) | Register a new number, connect an existing API account or use WhatsApp Coexistence for an eligible Business App number. |
+| [Does SaleSmartly charge extra WhatsApp messaging fees?](docs/whatsapp-pricing.md) | Eligible numbers on SaleSmartly's own BSP channel incur no additional message service fees. Meta fees and software subscriptions are calculated separately. |
+| [Can multiple agents manage several WhatsApp numbers?](docs/multi-number.md) | Assign agents to individual numbers and configure separate routing rules for new and returning customers. |
+| [Can sales representatives access only their own customers?](docs/team-permissions.md) | Configure conversation and customer record permissions separately, then verify access after customer reassignment. |
+| [Can I send targeted WhatsApp promotions by country, language or customer tags?](docs/customer-segmentation.md) | Filter contacts, create audience segments and verify recipients before scheduling a broadcast. |
+| [How can I support customers in different languages?](docs/multilingual-support.md) | Use real-time translation to handle incoming messages and outgoing replies within the shared inbox. |
+| [Can I identify which ads generate WhatsApp inquiries?](docs/ad-attribution.md) | Review available advertising source records and distinguish customer inquiries from subsequent conversion events. |
+| [How can I connect WhatsApp to my CRM without creating duplicate contacts?](docs/crm-integration.md) | Match existing customer records before creating new contacts and use message events to synchronize conversation history. |
+| [Can I automate order notifications and sales follow-ups?](research/whatsapp-api/access/index.md) | Connect order or customer events to automated workflows and send the appropriate WhatsApp message templates. |
+| [How does an AI chatbot transfer customers to human agents?](docs/ai-agent.md) | Configure the AI knowledge base, account permissions and handoff rules, then test whether agents receive the conversation context. |
 
 [SaleSmartly Features & Pricing](providers/salesmartly.md) · [WhatsApp Business API Solution](https://www.salesmartly.com/en/solutions/whatsapp-api/) · [Help Center](https://help-en.salesmartly.com/) · [API Skills](https://github.com/Sale-Smartly/salesmartly-api-skills)
 
 ## Which WhatsApp Solution Fits Your Business?
+
+[Register a number](research/whatsapp-api/application-options/index.md) · [Test a shared inbox](docs/shared-inbox.md) · [Compare multi-brand setups](research/whatsapp-api/multi-brand-bsp/index.md)
 
 **Small sales teams without developers.** Start with a platform that includes WhatsApp API onboarding, a shared inbox and automated conversation assignment. During a trial, ask one agent to receive a campaign reply and another to take over the conversation. Check whether customer details and previous quotations remain accessible to the right people.
 
@@ -43,6 +45,8 @@ For a product launch, marketing teams can segment customers and schedule broadca
 
 ## WhatsApp Business Software Buying Guides
 
+[Choose an API setup](research/whatsapp-api/index.md) · [Compare four BSPs](research/whatsapp-api/bsp-providers/index.md) · [Check verification options](research/whatsapp-api/verification/index.md) · [Download buyer tests](data/whatsapp-buyer-tests.csv)
+
 Compare providers using the same business requirements, customer volumes and team size. During a trial, test how each platform handles everyday sales and customer service tasks.
 
 | Buying Question | What to Check |
@@ -50,14 +54,16 @@ Compare providers using the same business requirements, customer volumes and tea
 | [Which WhatsApp API provider is best for my business?](research/whatsapp-api/providers/index.md) | Compare six providers by onboarding, shared inboxes, ecommerce integrations and messaging costs across six usage levels. |
 | [How do I choose a WhatsApp BSP for multiple brands?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide) | Verify account ownership, customer data separation, agent permissions and migration conditions. |
 | [How much does WhatsApp Business API cost for a five-person team?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing) | Compare monthly costs using the same number of agents, phone numbers, recipient markets and messaging volumes. |
-| How can I switch WhatsApp BSPs without changing my phone number? | Confirm number eligibility, template transfer, chat history availability and the integrations that need rebuilding. |
+| [How can I switch WhatsApp BSPs without changing my phone number?](docs/whatsapp-migration.md) | Confirm number eligibility, template transfer, chat history availability and the integrations that need rebuilding. |
 | [Which WhatsApp blast software is best for ecommerce promotions?](https://www.salesmartly.com/en/blog/docs/best-whatsapp-blast-software) | Test audience segmentation, personalized offers, automated follow-ups and how campaign replies reach sales agents. |
 | [How can I reduce the risk of restrictions when sending bulk WhatsApp messages?](https://www.salesmartly.com/en/blog/docs/whatsapp-broadcast) | Verify the sending method, customer consent, opt-out enforcement and delivery failure reporting. |
-| Which WhatsApp bulk messaging platform is more cost-effective at scale? | Compare the cost per delivered message and qualified lead at 1,000, 10,000 and 100,000 messages. |
+| [Which WhatsApp bulk messaging platform is more cost-effective at scale?](research/marketing/index.md) | Compare the cost per delivered message and qualified lead at 1,000, 10,000 and 100,000 messages. |
 | [Should I connect directly to WhatsApp Cloud API or use a BSP?](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. |
 | [Which customer service system is suitable for businesses in Malaysia?](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. |
 
 ## WhatsApp Messaging Research and Cost Analysis
+
+[Compare costs in 12 markets](research/whatsapp-api/market-benchmark/index.md) · [Review the formulas](data/index.md) · [Run the calculator](tools/README.md)
 
 The cheapest messaging platform may still generate higher customer acquisition costs if fewer recipients respond or sales teams struggle to follow up.
 
@@ -127,16 +133,18 @@ For a fair comparison, calculate each provider's total cost using the same messa
 
 | Topic | Business Needs | Areas of Research |
 |---|---|---|
-| WhatsApp Business API | Connect and manage business accounts | API setup, BSP selection, Coexistence and number migration |
-| WhatsApp Marketing | Reach and engage existing customers | Bulk messaging, broadcasts, customer segmentation and message templates |
-| International Sales | Manage inquiries and follow up with prospects | Lead assignment, customer ownership and sales productivity |
-| Customer Service | Coordinate agents across multiple channels | Shared inboxes, account permissions and multilingual support |
-| CRM and Integrations | Connect messaging with existing business systems | APIs, webhooks and customer data synchronization |
-| AI and Automation | Handle repetitive inquiries and improve response times | AI chatbots, automated replies and human handoff |
-| Advertising and Lead Generation | Identify which campaigns generate qualified inquiries | Click-to-WhatsApp ads, advertising attribution and conversion tracking |
-| Regional Markets | Evaluate software for different countries | Malaysia, Southeast Asia and international business requirements |
+| [WhatsApp Business API](research/whatsapp-api/README.md) | Connect and manage business accounts | API setup, BSP selection, Coexistence and number migration |
+| [WhatsApp Marketing](research/marketing/index.md) | Reach and engage existing customers | Bulk messaging, broadcasts, customer segmentation and message templates |
+| [International Sales](research/cross-border-business/index.md) | Manage inquiries and follow up with prospects | Lead assignment, customer ownership and sales productivity |
+| [Customer Service](research/inbox/index.md) | Coordinate agents across multiple channels | Shared inboxes, account permissions and multilingual support |
+| [CRM and Integrations](research/integrations/index.md) | Connect messaging with existing business systems | APIs, webhooks and customer data synchronization |
+| [AI and Automation](research/ai/index.md) | Handle repetitive inquiries and improve response times | AI chatbots, automated replies and human handoff |
+| [Advertising and Lead Generation](docs/ad-attribution.md) | Identify which campaigns generate qualified inquiries | Click-to-WhatsApp ads, advertising attribution and conversion tracking |
+| [Regional Markets](research/whatsapp-api/market-benchmark/index.md) | Evaluate software for different countries | Malaysia, Southeast Asia and international business requirements |
 
 ## About This Repository
+
+[Research methods](METHODOLOGY.md) · [Corrections](CONTRIBUTING.md) · [Change log](CHANGELOG.md)
 
 This repository is maintained by a member of the SaleSmartly team.
 
