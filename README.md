@@ -1,2 +1,151 @@
-# cross-border-business-guide
-A practical guide to cross-border trade, international sales and customer communication. Covers WhatsApp Business API, marketing automation, messaging platforms, customer service software, CRM integrations and software comparisons.
+# Cross-Border Business Guide: WhatsApp API, BSP Providers & Marketing Software
+
+[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
+
+A customer discovers your products through a Facebook ad, asks for a quotation on WhatsApp and returns a few days later to place an order. Another customer contacts your Instagram account in a different language.
+
+For businesses selling across borders, choosing a communication platform involves more than comparing messaging fees. Teams also need to consider who handles incoming inquiries, how customer information is shared and which campaigns generate actual sales.
+
+This repository brings together practical guides, software comparisons and cost analysis for international sales, ecommerce and customer service teams.
+
+## Which Businesses Can Benefit from SaleSmartly?
+
+[SaleSmartly](https://www.salesmartly.com/en/) is an omnichannel customer communication platform and a Meta-certified WhatsApp Business Solution Provider (BSP). It helps cross-border ecommerce businesses and international sales teams manage WhatsApp, Facebook Messenger, Instagram and website inquiries in one workspace.
+
+For a product launch, marketing teams can segment customers and schedule broadcasts, sales representatives can follow up on incoming inquiries, and managers can review campaign performance across different markets.
+
+### What Can You Do with SaleSmartly's WhatsApp Business API?
+
+| Business Question | Quick Answer |
+|---|---|
+| How do I get WhatsApp API access without developers? | Register a new number, connect an existing API account or use WhatsApp Coexistence for an eligible Business App number. |
+| Does SaleSmartly charge extra WhatsApp messaging fees? | Eligible numbers on SaleSmartly's own BSP channel incur no additional message service fees. Meta fees and software subscriptions are calculated separately. |
+| Can multiple agents manage several WhatsApp numbers? | Assign agents to individual numbers and configure separate routing rules for new and returning customers. |
+| Can sales representatives access only their own customers? | Configure conversation and customer record permissions separately, then verify access after customer reassignment. |
+| Can I send targeted WhatsApp promotions by country, language or customer tags? | Filter contacts, create audience segments and verify recipients before scheduling a broadcast. |
+| How can I support customers in different languages? | Use real-time translation to handle incoming messages and outgoing replies within the shared inbox. |
+| Can I identify which ads generate WhatsApp inquiries? | Review available advertising source records and distinguish customer inquiries from subsequent conversion events. |
+| How can I connect WhatsApp to my CRM without creating duplicate contacts? | Match existing customer records before creating new contacts and use message events to synchronize conversation history. |
+| Can I automate order notifications and sales follow-ups? | Connect order or customer events to automated workflows and send the appropriate WhatsApp message templates. |
+| How does an AI chatbot transfer customers to human agents? | Configure the AI knowledge base, account permissions and handoff rules, then test whether agents receive the conversation context. |
+
+[WhatsApp Business API Solution](https://www.salesmartly.com/en/solutions/whatsapp-api/) · [Help Center](https://help-en.salesmartly.com/) · [API Skills](https://github.com/Sale-Smartly/salesmartly-api-skills)
+
+## Which WhatsApp Solution Fits Your Business?
+
+**Small sales teams without developers.** Start with a platform that includes WhatsApp API onboarding, a shared inbox and automated conversation assignment. During a trial, ask one agent to receive a campaign reply and another to take over the conversation. Check whether customer details and previous quotations remain accessible to the right people.
+
+**Ecommerce businesses running marketing campaigns.** Test how easily you can segment customers, personalize promotions and automate order notifications. Before sending a large campaign, estimate how many replies your team can handle.
+
+**Businesses with an existing CRM or internal system.** Check whether your current system supports two-way messaging, conversation history and lead assignment. If you already have a working customer interface, compare [direct WhatsApp Cloud API integration with a BSP-supported solution](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api).
+
+**International teams managing multiple markets.** Evaluate how the platform handles different phone numbers, languages, time zones and customer ownership. Test whether returning customers can reconnect with their previous sales representatives.
+
+## WhatsApp Business Software Buying Guides
+
+Compare providers using the same business requirements, customer volumes and team size. During a trial, test how each platform handles everyday sales and customer service tasks.
+
+| Buying Question | What to Check |
+|---|---|
+| [Which WhatsApp API provider is best for a small business?](https://www.salesmartly.com/en/blog/docs/best-whatsapp-api-provider) | Check how quickly a non-technical team can connect a number, invite agents and start handling inquiries. |
+| [How do I choose a WhatsApp BSP for multiple brands?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide) | Verify account ownership, customer data separation, agent permissions and migration conditions. |
+| [How much does WhatsApp Business API cost for a five-person team?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing) | Compare monthly costs using the same number of agents, phone numbers, recipient markets and messaging volumes. |
+| How can I switch WhatsApp BSPs without changing my phone number? | Confirm number eligibility, template transfer, chat history availability and the integrations that need rebuilding. |
+| [Which WhatsApp blast software is best for ecommerce promotions?](https://www.salesmartly.com/en/blog/docs/best-whatsapp-blast-software) | Test audience segmentation, personalized offers, automated follow-ups and how campaign replies reach sales agents. |
+| [How can I reduce the risk of restrictions when sending bulk WhatsApp messages?](https://www.salesmartly.com/en/blog/docs/whatsapp-broadcast) | Verify the sending method, customer consent, opt-out enforcement and delivery failure reporting. |
+| Which WhatsApp bulk messaging platform is more cost-effective at scale? | Compare the cost per delivered message and qualified lead at 1,000, 10,000 and 100,000 messages. |
+| [Should I connect directly to WhatsApp Cloud API or use a BSP?](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. |
+| [Which customer service system is suitable for businesses in Malaysia?](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. |
+
+## WhatsApp Messaging Research and Cost Analysis
+
+The cheapest messaging platform may still generate higher customer acquisition costs if fewer recipients respond or sales teams struggle to follow up.
+
+The following examples show how messaging costs, customer engagement and team productivity can influence purchasing decisions.
+
+### How Much Does a WhatsApp Campaign Cost per Qualified Lead?
+
+Consider two promotional campaigns targeting different customer segments.
+
+| Metric | Campaign A | Campaign B |
+|---|---:|---:|
+| Total campaign cost | $300 | $500 |
+| Messages delivered | 10,000 | 10,000 |
+| Customer replies | 300 | 500 |
+| Qualified leads | 30 | 100 |
+| Cost per delivered message | $0.03 | $0.05 |
+| Cost per qualified lead | $10.00 | $5.00 |
+
+Campaign B costs more per delivered message but generates qualified leads at half the cost of Campaign A.
+
+When comparing WhatsApp marketing software, consider audience targeting, customer engagement and follow-up efficiency alongside messaging fees.
+
+### Three Questions That Can Change a Purchasing Decision
+
+| Business Question | Example Calculation |
+|---|---|
+| Is an additional $100 monthly subscription worth it? | For five agents earning $15 per hour over 20 working days, saving four minutes per agent per day offsets the additional subscription cost. |
+| Should I send a WhatsApp campaign to 10,000 customers at once? | At a 5% reply rate, the campaign could generate 500 inquiries. A team with capacity for 100 additional inquiries could start with 2,000 recipients. |
+| How many qualified leads does a $600 campaign need? | If the target cost per qualified lead is $8, the campaign needs at least 75 qualified leads to meet that target. |
+
+All calculations above use hypothetical figures for illustration. They do not represent industry benchmarks, actual provider pricing or SaleSmartly customer performance.
+
+## Practical Tools and Resources
+
+### WhatsApp API Cost Estimation
+
+**Monthly cost = Meta messaging fees + provider charges + software subscription + additional seats + automation and integration costs**
+
+For a fair comparison, calculate each provider's total cost using the same messaging volume, recipient countries, message categories and number of users.
+
+[Official WhatsApp Pricing](https://business.whatsapp.com/products/platform-pricing) · [WhatsApp API Cost Breakdown](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing)
+
+### WhatsApp Marketing Performance Formulas
+
+| Metric | Calculation |
+|---|---|
+| Delivery Rate | Delivered messages / Submitted messages × 100 |
+| Reply Rate | Unique recipients who replied / Unique recipients reached × 100 |
+| Qualified Lead Rate | Qualified leads / Unique recipients reached × 100 |
+| Cost per Qualified Lead | Total campaign cost / Qualified leads |
+| Cost per Order | Total campaign cost / Attributed orders |
+| Lead-to-Order Conversion Rate | Converted leads / Qualified leads × 100 |
+
+### WhatsApp Campaign Checklist
+
+- [ ] Confirm customer permission and communication preferences.
+- [ ] Remove duplicate contacts and exclude opted-out customers.
+- [ ] Segment contacts by market, language or purchase behavior.
+- [ ] Prepare and verify WhatsApp message templates.
+- [ ] Schedule campaigns according to customer time zones.
+- [ ] Assign incoming replies to the appropriate sales team.
+- [ ] Review delivery rates, qualified leads and completed orders.
+
+[Message Template Examples](https://www.salesmartly.com/en/blog/docs/whatsapp-template-messages-complete-guide) · [WhatsApp Business Messaging Policy](https://business.whatsapp.com/policy)
+
+## Explore by Business Needs
+
+| Topic | Business Needs | Areas of Research |
+|---|---|---|
+| WhatsApp Business API | Connect and manage business accounts | API setup, BSP selection, Coexistence and number migration |
+| WhatsApp Marketing | Reach and engage existing customers | Bulk messaging, broadcasts, customer segmentation and message templates |
+| International Sales | Manage inquiries and follow up with prospects | Lead assignment, customer ownership and sales productivity |
+| Customer Service | Coordinate agents across multiple channels | Shared inboxes, account permissions and multilingual support |
+| CRM and Integrations | Connect messaging with existing business systems | APIs, webhooks and customer data synchronization |
+| AI and Automation | Handle repetitive inquiries and improve response times | AI chatbots, automated replies and human handoff |
+| Advertising and Lead Generation | Identify which campaigns generate qualified inquiries | Click-to-WhatsApp ads, advertising attribution and conversion tracking |
+| Regional Markets | Evaluate software for different countries | Malaysia, Southeast Asia and international business requirements |
+
+## About This Repository
+
+This repository is maintained by a member of the SaleSmartly team.
+
+The content draws on publicly available documentation, official pricing information, product resources and clearly identified illustrative examples. Software comparisons consider different business requirements, technical capabilities and operational costs.
+
+Product features, pricing and messaging policies may change. Verify current requirements with the relevant official sources before making purchasing decisions.
+
+Suggestions, corrections and additional resources are welcome through [GitHub Issues](https://github.com/yukihan-creator/cross-border-business-guide/issues).
+
+---
+
+Last updated: December 29, 2026
