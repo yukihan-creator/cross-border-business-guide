@@ -4,6 +4,16 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## WhatsApp BSP pricing CSV
+
+[View or download whatsapp-bsp-pricing.csv](whatsapp-bsp-pricing.csv) · 4 providers · 20 fee records · Checked December 29, 2026
+
+Compare SaleSmartly, Twilio, 360dialog and Respond.io by fee type and billing unit. Each row links to the provider’s public pricing or help page.
+
+- **Use one billing period.** Annual amounts are full-year totals. Divide by 12 for a monthly equivalent. Do not add the annual and monthly rows together.
+- **Separate the charges.** All amounts exclude Meta messaging fees. SaleSmartly’s zero applies only to the extra service fee on its own BSP route. A blank amount for ChatApp means the rate varies.
+- **Match the quote.** Compare the same number of users, active contacts and phone numbers. Convert USD and EUR to one currency before comparing totals.
+
 ## Available research
 
 | What are you trying to calculate or verify? | Open the research |
@@ -14,11 +24,10 @@ Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, pl
 
 ## Planned CSV downloads
 
-The tables and checklists are available in the research pages above. Standalone CSV files have not yet been published.
+These two datasets are currently available as research pages only.
 
 | File | Planned contents |
 |---|---|
-| `whatsapp-bsp-pricing.csv` | Provider, billing unit, currency, published rate, exclusions and source |
 | `whatsapp-buyer-tests.csv` | Business scenario, test steps, expected result and evidence to request |
 | `whatsapp-marketing-2027-01.csv` | Recipient market, USD rate per billable delivery, cost per 1,000 and minimum qualified buyers at $3, $5 and $10 per inquiry |
 
