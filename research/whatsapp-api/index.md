@@ -1,0 +1,20 @@
+# How to Choose a WhatsApp API Setup for Your Business
+
+[Home](../../README.md) · [Research directory](../README.md) · [WhatsApp API & BSPs](README.md)
+
+Start with one customer conversation your team handles every day. Where does the inquiry arrive, who replies and where is the outcome recorded?
+
+| Your current setup | What to test before you buy |
+|---|---|
+| Sales reps share a WhatsApp Business App number | Ask whether the number qualifies for Coexistence. Test how a returning buyer reaches the rep who sent the original quote. |
+| Your team already works in a CRM | Compare direct Cloud API integration with a WhatsApp Business Solution Provider (BSP). Check whether replies and delivery updates reach the right customer record. |
+| You already use a BSP | Confirm who controls the WhatsApp Business Account and phone number. Ask which templates, contacts and chat records you can keep if you switch. |
+
+## How to compare two quotes
+
+Suppose five sales reps handle inquiries from Malaysia and Singapore. A buyer asks for a quote on Monday and returns on Friday to change the order.
+
+1. [Compare WhatsApp API providers](providers/index.md). Ask each provider to show how the second message reaches the original rep and what a colleague can see if that rep is away.
+2. [Estimate monthly costs](pricing/index.md). Give both providers the same number of seats, phone numbers and expected messages by market and category. Request separate figures for Meta charges, software subscriptions and provider fees.
+
+If a quote leaves out CRM setup or migration work, ask for a separate one-time estimate before comparing first-year costs.
