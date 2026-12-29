@@ -1,0 +1,16 @@
+# WhatsApp campaign budget calculator
+
+Run from the repository root with Node.js 18 or later. No package installation, API key or network access is needed.
+
+```sh
+node tools/benchmark.mjs
+node tools/benchmark.mjs 2500 7.50 "United Kingdom"
+```
+
+[benchmark.mjs](benchmark.mjs) reads the [January 2027 USD marketing file](../data/whatsapp-marketing-2027-01.csv). The default is 1,000 billable deliveries and $5 per qualified buyer for all 12 markets. Optional arguments are a positive delivery count, a positive USD target with up to two decimals and a market name.
+
+Each run validates the 12 stored totals and all 36 buyer thresholds. It then prints CSV to standard output. The tool uses integer ten-thousandths of a dollar and rounds the buyer requirement upward. A false feasibility flag means there are fewer deliveries than required buyers. A true flag does not predict campaign performance.
+
+Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the spend before dividing by unique qualified buyers. The calculator is specific to the dated file and excludes non-message costs.
+
+[Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
