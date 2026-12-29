@@ -1,6 +1,6 @@
 # WhatsApp Business API Pricing Data and Buyer Checklists
 
-[Guide home](../README.md) · [Research directory](../research/README.md) · [WhatsApp API & BSPs](../research/whatsapp-api/README.md)
+[Guide home](../README.md) · [Data definitions](index.md) · [Calculator](../tools/README.md) · [Examples](../examples/README.md) · [Research directory](../research/README.md) · [WhatsApp API & BSPs](../research/whatsapp-api/README.md)
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
