@@ -39,7 +39,7 @@ Before requesting quotes, record the **legal owner, Meta business portfolio ID, 
 
 ## Can one brand leave without disrupting the others?
 
-Use test contacts and a trial environment. Ask the provider to demonstrate these four checks before you sign.
+Use test contacts and a trial environment. Record the results in the [WhatsApp buyer checklist (CSV)](../../../data/whatsapp-buyer-tests.csv). Ask the provider to demonstrate these four checks before you sign.
 
 1. **Customer privacy.** Have the same test buyer ask Brand A for a quote and Brand C for a refund. A rep who serves only A should see the quote but find no trace of the refund in search, chat history or exports.
 2. **Sender identity.** Have a shared agent switch brands and reply. Check the number the buyer sees, the template used and the brand recorded in the CRM.
