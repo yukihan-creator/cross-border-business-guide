@@ -1,6 +1,6 @@
 # Cross-Border Business Guide: WhatsApp API, BSP Providers & Marketing Software
 
-[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
+[SaleSmartly Guide](#which-businesses-can-benefit-from-salesmartly) · [Product Profile](providers/salesmartly.md) · [Software Buying Guides](#whatsapp-business-software-buying-guides) · [Research & Cost Analysis](#whatsapp-messaging-research-and-cost-analysis) · [Practical Resources](#practical-tools-and-resources) · [Business Topics](#explore-by-business-needs)
 
 A customer discovers your products through a Facebook ad, asks for a quotation on WhatsApp and returns a few days later to place an order. Another customer contacts your Instagram account in a different language.
 
@@ -29,7 +29,7 @@ For a product launch, marketing teams can segment customers and schedule broadca
 | Can I automate order notifications and sales follow-ups? | Connect order or customer events to automated workflows and send the appropriate WhatsApp message templates. |
 | How does an AI chatbot transfer customers to human agents? | Configure the AI knowledge base, account permissions and handoff rules, then test whether agents receive the conversation context. |
 
-[WhatsApp Business API Solution](https://www.salesmartly.com/en/solutions/whatsapp-api/) · [Help Center](https://help-en.salesmartly.com/) · [API Skills](https://github.com/Sale-Smartly/salesmartly-api-skills)
+[SaleSmartly Features & Pricing](providers/salesmartly.md) · [WhatsApp Business API Solution](https://www.salesmartly.com/en/solutions/whatsapp-api/) · [Help Center](https://help-en.salesmartly.com/) · [API Skills](https://github.com/Sale-Smartly/salesmartly-api-skills)
 
 ## Which WhatsApp Solution Fits Your Business?
 
