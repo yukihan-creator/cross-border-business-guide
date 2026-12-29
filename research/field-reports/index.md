@@ -1,0 +1,24 @@
+# How can teams run a repeatable messaging trial?
+
+[Research directory](../README.md) · [Guide home](../../README.md) · [Download acceptance tests](../../data/whatsapp-buyer-tests.csv)
+
+This page is a study protocol. No live customer outcomes have been published here. Start with synthetic accounts and an agreed script. Record the product edition, market, test date and account type.
+
+## What to check
+
+| Decision | Test | Evidence |
+|---|---|---|
+| Scope | Select one workflow and write down the expected outcome. | Test ID, configuration and documented exclusions. |
+| Repeatability | Run the same scenario with two shifts and a second language. | Timestamps and anonymized outcomes for every attempt. |
+| Disagreement | Have a second reviewer assess ambiguous cases. | Reasons for any changed classification. |
+| Publication | Aggregate results and remove identifying details. | Sample size, missing cases, limitations and review date. |
+
+## Example protocol for Malaysia
+
+Run the same stock inquiry in Malay, English and Chinese. Ask for 50 cartons excluding freight, then transfer the conversation to a new shift. Verify quantity, packaging unit, currency and freight terms separately.
+
+Use one row per scenario and language. Mark a test blocked if a required integration was unavailable. Include blocked tests in coverage reporting and keep them out of the pass-rate denominator. Report both counts. Never label a simulated result as a customer benchmark.
+
+## Next steps
+
+[Download trial worksheet](../../data/whatsapp-buyer-tests.csv) · [Research standards](../../METHODOLOGY.md)
