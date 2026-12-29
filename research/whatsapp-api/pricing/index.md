@@ -188,6 +188,6 @@ For Malaysian recipients, 10,000 utility messages cost $140 at standard list rat
 
 [Meta Pricing Documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) · [SaleSmartly Pricing](https://www.salesmartly.com/en/pricing/) · [WhatsApp Business API Pricing Guide](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing)
 
-[Cloud API vs. BSP](../access/index.md) · [WhatsApp API Provider Comparison](../providers/index.md) · [BSP Billing Comparison](../bsp-providers/index.md) · [SaleSmartly Product Profile](../../../providers/salesmartly.md)
+[Cloud API vs. BSP](../access/index.md) · [WhatsApp API Provider Comparison](../providers/index.md) · [BSP Billing Comparison](../bsp-providers/index.md) · [Number setup and switching costs](../application-options/index.md) · [SaleSmartly Product Profile](../../../providers/salesmartly.md)
 
 Maintained by a member of the SaleSmartly team. Calculations use published pricing information and illustrative business scenarios. January 2027 rates reflect announced changes and should be verified against the applicable billing period.
