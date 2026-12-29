@@ -59,6 +59,6 @@ If your developers are connecting an existing CRM directly, see [Cloud API vs. B
 
 **Switching cost example.** If rebuilding templates and reconnecting your CRM takes eight hours at US$30 per hour, setup costs US$240. A US$60 monthly saving takes four months to recover that cost, before any downtime or overlapping subscriptions.
 
-[Compare API platforms](../providers/index.md) · [Compare BSPs](../bsp-providers/index.md) · [Estimate messaging costs](../pricing/index.md) · [SaleSmartly profile](../../../providers/salesmartly.md)
+[Compare API platforms](../providers/index.md) · [Compare BSPs](../bsp-providers/index.md) · [Plan a brand handover](../multi-brand-bsp/index.md) · [Estimate messaging costs](../pricing/index.md) · [SaleSmartly profile](../../../providers/salesmartly.md)
 
 Maintained by a SaleSmartly team member. The checklist and cost example are illustrative. Eligibility and setup steps depend on the account and provider.
