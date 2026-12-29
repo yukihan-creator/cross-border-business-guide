@@ -10,4 +10,4 @@
 
 ## Suggested reading order
 
-[Cloud API vs. BSP](access/index.md) → [Provider comparison](providers/index.md) → [Pricing and cost analysis](pricing/index.md)
+[Cloud API vs. BSP](access/index.md) → [API platform comparison](providers/index.md) → [BSP billing and support](bsp-providers/index.md) → [Pricing and cost analysis](pricing/index.md)
