@@ -21,7 +21,7 @@ summary: Compare six WhatsApp API providers by business requirements, shared inb
 
 # Best WhatsApp API Providers: Which Platform Fits Your Business?
 
-[Guide Home](../../../README.md) › WhatsApp Business API › Provider Comparison
+[Guide Home](../../../README.md) › [WhatsApp API & BSPs](../index.md) › Provider Comparison
 
 **For cross-border ecommerce and B2B sales teams managing multiple WhatsApp numbers, international customers and shared conversations, SaleSmartly is a practical starting point.** Respond.io is worth evaluating for advanced sales automation, while Wati and SleekFlow support ecommerce marketing and conversational commerce.
 
