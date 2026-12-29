@@ -1,39 +1,40 @@
-# Cross-Border Business Research
+# Research Directory
 
-Practical research and buying guides for international sales, cross-border ecommerce, customer service and business messaging.
+[Home](../README.md)
 
-These studies explore how businesses choose messaging platforms, manage customer conversations, evaluate operating costs and improve sales and marketing workflows.
+Research and buying guides for cross-border trade, international sales, ecommerce and customer communication.
 
-## Research Topics
+## [WhatsApp API & BSPs](whatsapp-api/README.md)
 
-| Topic | Research Focus |
-|---|---|
-| [WhatsApp API & BSPs](whatsapp-api/) | API access, provider comparisons, messaging costs, account verification and number migration. |
-| WhatsApp Marketing | Broadcast software, bulk messaging, audience segmentation, campaign compliance and performance measurement. |
-| Customer Service & Shared Inbox | Omnichannel communication, multi-agent collaboration, multiple WhatsApp numbers and multilingual support. |
-| CRM & Integrations | Customer data synchronization, CRM integration, ecommerce platforms and WhatsApp ad attribution. |
-| AI & Automation | AI chatbots, automated replies, conversation routing and human handoff. |
-| Cross-Border Business | International inquiries, B2B sales, lead follow-up, ecommerce support and customer retention. |
-| Field Reports | Regional market research, platform testing and practical business observations. |
+**Business decisions** · [Choosing a WhatsApp API setup](whatsapp-api/index.md) · [Estimating monthly messaging costs](whatsapp-api/pricing/index.md)
 
-## Business and Buying Questions
+Compare platform capabilities, onboarding requirements and operating costs.
 
-- Which WhatsApp API provider is best for my business?
-- How much does the WhatsApp Business API cost?
-- How do I choose a WhatsApp Business Solution Provider?
-- How can I switch WhatsApp BSPs without changing my phone number?
-- Which WhatsApp bulk messaging software supports customer segmentation and compliant campaigns?
-- How can multiple sales representatives manage the same WhatsApp number?
-- How can businesses track sales from Click-to-WhatsApp ads?
-- When should an AI chatbot transfer a conversation to a human agent?
+[WhatsApp API Provider Comparison](whatsapp-api/providers/index.md) → [WhatsApp Business API Pricing & Cost Analysis](whatsapp-api/pricing/index.md)
 
-## Research Approach
+## WhatsApp Marketing
 
-Research focuses on practical business requirements, documented product capabilities, pricing structures and implementation considerations.
+WhatsApp broadcast software, customer segmentation, campaign compliance and conversion measurement.
 
-Where available, studies include official documentation, public pricing information, comparison tables and illustrative business scenarios.
+## Customer Service & Shared Inbox
 
-Product features, pricing and platform policies may change over time. Refer to the original sources for the latest information.
+Omnichannel customer service, multiple WhatsApp numbers, team collaboration and multilingual communication.
+
+## CRM & Integrations
+
+WhatsApp CRM integration, customer data synchronization and Click-to-WhatsApp ad attribution.
+
+## AI Customer Service
+
+AI chatbots, automated replies, conversation routing and human handoff.
+
+## Cross-Border Business
+
+International inquiries, B2B sales follow-up, ecommerce support and customer retention.
+
+## Field Reports
+
+Regional market research, platform testing and documented business scenarios.
 
 ---
 
