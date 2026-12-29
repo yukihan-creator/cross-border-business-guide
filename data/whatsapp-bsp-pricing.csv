@@ -1,0 +1,21 @@
+provider,product_or_route,fee_type,amount,currency,billing_unit,conditions,meta_messaging_fees,source_url,checked_on
+SaleSmartly,SaleSmartly BSP,channel_service,0,USD,per message,Own BSP route only. Software and applicable Meta fees still apply.,Excluded,https://help-en.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-29
+SaleSmartly,ChatApp via SaleSmartly,channel_service,,,per applicable ChatApp terms,Variable. ChatApp fees may apply even to Meta-free messages. Check the channel agreement.,Excluded,https://help-en.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-29
+SaleSmartly,Pro,software,15.90,USD,per month,Monthly billing. Default configuration: 2 members and 10 official channel accounts.,Excluded,https://www.salesmartly.com/en/pricing/,2026-12-29
+SaleSmartly,Max,software,199.00,USD,per month,Monthly billing. Default configuration: 10 members and 30 official channel accounts.,Excluded,https://www.salesmartly.com/en/pricing/,2026-12-29
+Twilio,WhatsApp Messaging,message_handling,0.005,USD,per billable message,Standard inbound or outbound message. Excludes optional features and custom agreements.,Excluded,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-29
+Twilio,WhatsApp Messaging,failed_message_processing,0.001,USD,per failed message,Only for messages with final status Failed. Do not apply to all undelivered messages.,Excluded,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-29
+360dialog,Regular,license,49,EUR,per number per month,Monthly billing.,Excluded,https://360dialog.com/pricing?product=whatsapp-api,2026-12-29
+360dialog,Regular,license,490,EUR,per number per year,Annual billing. Full annual amount.,Excluded,https://360dialog.com/pricing?product=whatsapp-api,2026-12-29
+360dialog,Premium,license,99,EUR,per number per month,Monthly billing.,Excluded,https://360dialog.com/pricing?product=whatsapp-api,2026-12-29
+360dialog,Premium,license,1089,EUR,per number per year,Annual billing. Full annual amount.,Excluded,https://360dialog.com/pricing?product=whatsapp-api,2026-12-29
+360dialog,Scale,license,500,EUR,per number per month,Monthly billing.,Excluded,https://360dialog.com/pricing?product=whatsapp-api,2026-12-29
+Respond.io,Starter,software,99,USD,per month,Monthly billing. 5 users. Unlimited monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Starter,software,948,USD,per year,Annual billing. Full annual amount. 5 users. Unlimited monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Starter,extra_user,15,USD,per extra user per month,Monthly billing only. Annual plans have different extra-user rates.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Growth,software,199,USD,per month,Monthly billing. 10 users. 1000 monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Growth,software,1908,USD,per year,Annual billing. Full annual amount. 10 users. 1000 monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Growth,extra_user,25,USD,per extra user per month,Monthly billing only. Annual plans have different extra-user rates.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Advanced,software,349,USD,per month,Monthly billing. 10 users. 1000 monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Advanced,software,3348,USD,per year,Annual billing. Full annual amount. 10 users. 1000 monthly active contacts.,Excluded,https://respond.io/pricing,2026-12-29
+Respond.io,Advanced,extra_user,30,USD,per extra user per month,Monthly billing only. Annual plans have different extra-user rates.,Excluded,https://respond.io/pricing,2026-12-29
