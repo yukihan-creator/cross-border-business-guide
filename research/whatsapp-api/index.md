@@ -1,6 +1,6 @@
 # How to Choose a WhatsApp API Setup for Your Business
 
-[Home](../../README.md) · [Research directory](../README.md) · [WhatsApp API & BSPs](README.md)
+[Home](../../README.md) · [Research directory](../README.md) · [WhatsApp API & BSPs](README.md) · [Business verification and badges](verification/index.md)
 
 Start with one customer conversation your team handles every day. Where does the inquiry arrive, who replies and where is the outcome recorded?
 
