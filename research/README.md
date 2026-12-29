@@ -10,7 +10,7 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 Compare platform capabilities, onboarding requirements and operating costs.
 
-[Cloud API vs. BSP](whatsapp-api/access/index.md) → [WhatsApp API Provider Comparison](whatsapp-api/providers/index.md) → [BSP Comparison](whatsapp-api/bsp-providers/index.md) → [WhatsApp Business API Pricing & Cost Analysis](whatsapp-api/pricing/index.md) → [Verification and blue ticks](whatsapp-api/verification/index.md)
+[Cloud API vs. BSP](whatsapp-api/access/index.md) → [WhatsApp API Provider Comparison](whatsapp-api/providers/index.md) → [BSP Comparison](whatsapp-api/bsp-providers/index.md) → [WhatsApp Business API Pricing & Cost Analysis](whatsapp-api/pricing/index.md) → [Marketing costs in 12 markets](whatsapp-api/market-benchmark/index.md) → [Verification and blue ticks](whatsapp-api/verification/index.md)
 
 ## WhatsApp Marketing
 
