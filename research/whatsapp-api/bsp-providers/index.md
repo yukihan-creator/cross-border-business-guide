@@ -52,7 +52,7 @@ Keeping the number does not guarantee that your inbox history or automation sett
 
 ## Related research
 
-[Cloud API vs. BSP](../access/index.md) · [Register or reconnect a number](../application-options/index.md) · [Compare six API platforms](../providers/index.md) · [Check verification support fees](../verification/index.md) · [Calculate total messaging costs](../pricing/index.md) · [SaleSmartly profile](../../../providers/salesmartly.md)
+[Cloud API vs. BSP](../access/index.md) · [Register or reconnect a number](../application-options/index.md) · [Compare six API platforms](../providers/index.md) · [Check verification support fees](../verification/index.md) · [Calculate total messaging costs](../pricing/index.md) · [Budget by market](../market-benchmark/index.md) · [SaleSmartly profile](../../../providers/salesmartly.md)
 
 [Further reading on BSP selection](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide)
 
