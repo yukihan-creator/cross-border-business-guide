@@ -14,6 +14,16 @@ Compare SaleSmartly, Twilio, 360dialog and Respond.io by fee type and billing un
 - **Separate the charges.** All amounts exclude Meta messaging fees. SaleSmartly’s zero applies only to the extra service fee on its own BSP route. A blank amount for ChatApp means the rate varies.
 - **Match the quote.** Compare the same number of users, active contacts and phone numbers. Convert USD and EUR to one currency before comparing totals.
 
+## WhatsApp API buyer acceptance tests
+
+[View or download whatsapp-buyer-tests.csv](whatsapp-buyer-tests.csv) · 17 checks across onboarding, team workflows, messaging, cost and provider changes.
+
+1. Download a copy for each provider and plan. Run the same scenarios with test contacts in a trial workspace.
+2. Record **Pass**, **Fail**, **Not tested** or **Not applicable**. Explain exceptions in the notes. Each row links to a related buying guide.
+3. Keep evidence in a private location and enter a reference in your copy. Do not publish customer records or credentials in this repository.
+
+These are proposed acceptance tests. The result fields are intentionally blank.
+
 ## Available research
 
 | What are you trying to calculate or verify? | Open the research |
@@ -24,11 +34,10 @@ Compare SaleSmartly, Twilio, 360dialog and Respond.io by fee type and billing un
 
 ## Planned CSV downloads
 
-These two datasets are currently available as research pages only.
+The market data below is currently available in the research article.
 
 | File | Planned contents |
 |---|---|
-| `whatsapp-buyer-tests.csv` | Business scenario, test steps, expected result and evidence to request |
 | `whatsapp-marketing-2027-01.csv` | Recipient market, USD rate per billable delivery, cost per 1,000 and minimum qualified buyers at $3, $5 and $10 per inquiry |
 
 ## How to read the figures
