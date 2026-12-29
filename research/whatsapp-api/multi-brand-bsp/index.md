@@ -48,7 +48,7 @@ Use test contacts and a trial environment. Ask the provider to demonstrate these
 
 ## How much would moving two numbers save?
 
-At the published 360dialog Regular monthly rate of €49 per number, six numbers cost €294 a month. Four cost €196. If two licenses can be cancelled independently, the original invoice falls by **€98 per month**.
+At the [published 360dialog Regular monthly rate](../../../data/whatsapp-bsp-pricing.csv) of €49 per number, six numbers cost €294 a month. Four cost €196. If two licenses can be cancelled independently, the original invoice falls by **€98 per month**.
 
 Suppose the group still pays €68 a month for Brand C’s replacement service and spends €240 on setup. The group saves **€30 a month** and breaks even after **eight months**. If the old contract requires all six licenses until renewal, include the overlap before setting a transfer date.
 
