@@ -33,7 +33,7 @@ A WhatsApp Business Solution Provider (BSP) helps businesses connect to the What
 
 ## How do message volume and phone numbers affect cost?
 
-Consider a team with two numbers, five agents, 10,000 outbound messages and 2,000 inbound replies per month. Using the public monthly rates linked above, the provider charges alone would be:
+Consider a team with two numbers, five agents, 10,000 outbound messages and 2,000 inbound replies per month. Using the [published provider rates (CSV)](../../../data/whatsapp-bsp-pricing.csv), the provider charges alone would be:
 
 | Billing model | Calculation | Monthly provider charge |
 |---|---|---|
