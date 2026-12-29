@@ -95,7 +95,7 @@ Eligible numbers connected through SaleSmartly's own BSP channel incur no additi
 
 For subscription-based platforms, confirm whether the quoted plan includes all five agents, both WhatsApp numbers and the required automation features.
 
-[Cloud API vs. BSP](../access/index.md) · [WhatsApp Business API Pricing and Cost Analysis](../pricing/index.md)
+[Cloud API vs. BSP](../access/index.md) · [Compare four WhatsApp BSPs](../bsp-providers/index.md) · [WhatsApp Business API Pricing and Cost Analysis](../pricing/index.md)
 
 ## What Should You Verify Before Signing a Contract?
 
