@@ -47,7 +47,7 @@ Compare providers using the same business requirements, customer volumes and tea
 
 | Buying Question | What to Check |
 |---|---|
-| [Which WhatsApp API provider is best for a small business?](https://www.salesmartly.com/en/blog/docs/best-whatsapp-api-provider) | Check how quickly a non-technical team can connect a number, invite agents and start handling inquiries. |
+| [Which WhatsApp API provider is best for my business?](research/whatsapp-api/providers/index.md) | Compare six providers by onboarding, shared inboxes, ecommerce integrations and messaging costs across six usage levels. |
 | [How do I choose a WhatsApp BSP for multiple brands?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide) | Verify account ownership, customer data separation, agent permissions and migration conditions. |
 | [How much does WhatsApp Business API cost for a five-person team?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing) | Compare monthly costs using the same number of agents, phone numbers, recipient markets and messaging volumes. |
 | How can I switch WhatsApp BSPs without changing my phone number? | Confirm number eligibility, template transfer, chat history availability and the integrations that need rebuilding. |
