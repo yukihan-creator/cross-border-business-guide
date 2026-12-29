@@ -32,13 +32,15 @@ These are proposed acceptance tests. The result fields are intentionally blank.
 | Can one brand move its numbers without disrupting the others? | [Account ownership, permissions and handover tests](../research/whatsapp-api/multi-brand-bsp/index.md) |
 | How many qualified inquiries would justify 1,000 marketing messages? | [Marketing costs and inquiry targets in 12 markets](../research/whatsapp-api/market-benchmark/index.md) |
 
-## Planned CSV downloads
+## WhatsApp marketing costs by country
 
-The market data below is currently available in the research article.
+[View or download whatsapp-marketing-2027-01.csv](whatsapp-marketing-2027-01.csv) · [12-market budget examples](../research/whatsapp-api/market-benchmark/index.md)
 
-| File | Planned contents |
-|---|---|
-| `whatsapp-marketing-2027-01.csv` | Recipient market, USD rate per billable delivery, cost per 1,000 and minimum qualified buyers at $3, $5 and $10 per inquiry |
+The CSV covers 1,000 billable marketing template deliveries per market at the USD list rates effective **January 1, 2027**, in the WhatsApp Business Account’s time zone. The market follows the recipient’s number. Meta messaging fees only.
+
+The three `min_leads` columns count distinct qualified buyers needed to keep the messaging cost per inquiry at or below $3, $5 or $10. They are budget thresholds, not observed response rates. For example, $86 in Malaysia requires 18 buyers at a $5 target because 17 buyers would cost $5.06 each.
+
+Checked December 29, 2026 against [Meta’s pricing schedule](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/), the [January USD table](https://frameconexa.com/en/blog/whatsapp-business-platform-rates-by-country-2027), [Twilio’s base rates](https://www.twilio.com/docs/whatsapp/key-concepts) and [YCloud’s January changes](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027).
 
 ## How to read the figures
 
