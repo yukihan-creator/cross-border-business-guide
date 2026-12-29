@@ -8,7 +8,7 @@ Start with one customer conversation your team handles every day. Where does the
 |---|---|
 | Sales reps share a WhatsApp Business App number | [Check Coexistence eligibility](application-options/index.md) before changing the number. Test how a returning buyer reaches the rep who sent the original quote. |
 | Your team already works in a CRM | [Compare direct Cloud API integration with a WhatsApp Business Solution Provider (BSP)](access/index.md). Check whether replies and delivery updates reach the right customer record. |
-| You already use a BSP | Confirm who controls the WhatsApp Business Account and phone number. [Compare BSPs](bsp-providers/index.md) and check which templates, contacts and chat records you can keep if you switch. |
+| You already use a BSP | Confirm who controls the WhatsApp Business Account and phone number. [Compare BSPs](bsp-providers/index.md) or [review multi-brand ownership](multi-brand-bsp/index.md) and check which templates, contacts and chat records you can keep if you switch. |
 
 ## How to compare two quotes
 
