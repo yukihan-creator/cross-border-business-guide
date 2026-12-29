@@ -54,6 +54,6 @@ Keeping the number does not guarantee that your inbox history or automation sett
 
 [Cloud API vs. BSP](../access/index.md) · [Register or reconnect a number](../application-options/index.md) · [Compare six API platforms](../providers/index.md) · [Multi-brand account ownership](../multi-brand-bsp/index.md) · [Check verification support fees](../verification/index.md) · [Calculate total messaging costs](../pricing/index.md) · [Budget by market](../market-benchmark/index.md) · [SaleSmartly profile](../../../providers/salesmartly.md)
 
-[Further reading on BSP selection](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide)
+[WhatsApp BSP acceptance tests (CSV)](../../../data/whatsapp-buyer-tests.csv) · [Further reading on BSP selection](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide)
 
 Maintained by a SaleSmartly team member. This comparison uses public provider documentation and illustrative calculations. It is not a paid-plan benchmark or a Meta ranking.
