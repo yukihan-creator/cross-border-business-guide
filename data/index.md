@@ -2,6 +2,10 @@
 
 [Downloads](README.md) · [Market study](../research/whatsapp-api/market-benchmark/index.md) · [Home](../README.md)
 
+## Additional datasets
+
+[Provider roles](providers.csv) are editorial categories. Profile paths start at the repository root. [Channel samples](customer-service-platforms.csv) record documented examples, with one proposed trial per platform. [October list prices](whatsapp-marketing-2026-10.csv) use USD per billable marketing delivery. Join to [January](whatsapp-marketing-2027-01.csv) by market and category before comparing prices.
+
 ## Reading the decision tables
 
 - [Support plans and incident scope](support-evidence.csv) — Compare the clock, severity and requester role before using response targets. [Compare WhatsApp BSP support times](../research/whatsapp-api/support/index.md).
