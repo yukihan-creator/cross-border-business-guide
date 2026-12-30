@@ -1,0 +1,29 @@
+[
+  {
+    "campaign": "offer",
+    "attempted": 1000,
+    "delivered": 800,
+    "respondents": 80,
+    "paidBuyers": 8,
+    "refundedBuyers": 0,
+    "costCents": 24000
+  },
+  {
+    "campaign": "reminder",
+    "attempted": 1000,
+    "delivered": 900,
+    "respondents": 36,
+    "paidBuyers": 12,
+    "refundedBuyers": 0,
+    "costCents": 24000
+  },
+  {
+    "campaign": "reminder_refund_scenario",
+    "attempted": 1000,
+    "delivered": 900,
+    "respondents": 36,
+    "paidBuyers": 12,
+    "refundedBuyers": 5,
+    "costCents": 24000
+  }
+]
