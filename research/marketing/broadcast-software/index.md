@@ -2,6 +2,8 @@
 
 [Topic overview](../index.md) · [All research](../../README.md) · [Methodology](../../../METHODOLOGY.md)
 
+[Compare five platforms with vendor sources](../../../data/whatsapp-broadcast-tools.csv) · [Test audience exclusions](../audience-segmentation/index.md) · [Estimate costs](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat orders](../returning-customer-promotions/index.md)
+
 ## Which WhatsApp bulk messaging tool fits a store with a small sales team?
 
 Start with the job that follows delivery. A store running flash sales needs to exclude recent buyers, route replies to available agents and reconcile paid orders. A store sending shipment notices needs reliable order events and duplicate protection. Give vendors separate tests for these workflows.
