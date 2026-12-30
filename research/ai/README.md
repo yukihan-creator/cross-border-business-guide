@@ -10,3 +10,9 @@
 - **After hours** — Trigger a transfer with all agents offline.
 
 [Compare inbox platforms](../whatsapp-api/providers/index.md) → [Review acceptance tests](../../data/whatsapp-buyer-tests.csv)
+
+## Independent studies
+
+1. [Compare multilingual AI platforms](platforms/index.md) — Which chatbot can handle multilingual ecommerce questions?
+2. [Measure resolution and human handoff](resolution-handoff/index.md) — When should a WhatsApp chatbot transfer a conversation to a person?
+
