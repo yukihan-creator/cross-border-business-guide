@@ -15,6 +15,14 @@ Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the 
 
 [Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
 
+## Rate changes and inquiry quality
+
+Run `node tools/research-check.mjs` with Node.js 18 or later from the repository root. No packages or network access are needed. [Source](research-check.mjs) · [Expected output](../examples/research.expected.json)
+
+The script joins [October](../data/whatsapp-marketing-2026-10.csv) and [January](../data/whatsapp-marketing-2027-01.csv) by market, computes USD changes at 10,000 deliveries per market and totals a fixed three-country example. It checks the repository snapshots only.
+
+The second part groups [synthetic events](../examples/inquiry-events.json) by lead and stage. Repeated stages count once. Conflicting source labels or outcomes cause an error. It reports inquiry ratios, known and unknown sources and AI outcomes. [Read the case definitions](../research/marketing/industry-inquiries/index.md) before interpreting the results.
+
 ## Verify the 36 break-even scenarios
 
 Run `node tools/check-scenarios.mjs` from the repository root with Node.js 18 or newer. The [checker](check-scenarios.mjs) compares [scenario totals](../data/cost-scenarios.csv) with the [January 2027 rate snapshot](../data/whatsapp-marketing-2027-01.csv) and rejects missing or repeated market and volume pairs. It runs locally without fetching updated rates.
