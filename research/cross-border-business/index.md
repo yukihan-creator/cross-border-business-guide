@@ -8,6 +8,14 @@ A buyer requests 500 units for delivery to Penang. The first rep knows the produ
 
 [Education admissions across time zones](education-inquiries/index.md) · [Review the five reported metrics](../../data/education-case-evidence.csv)
 
+## International sales by industry
+
+1. [Ecommerce](ecommerce/index.md) — follow a shipping quote across channels and verify sales attribution.
+2. [B2B exporters](export-b2b/index.md) — compare trade show forms, website inquiries and email follow-up.
+3. [Travel agencies and hotels](travel/index.md) — separate booking calls from guest support.
+
+[Compare the six cases](../field-reports/industry-outcomes/index.md) · [Download the evidence](../../data/industry-outcomes.csv)
+
 ## Independent studies
 
 1. [Plan a five-person export workflow](five-person-team/index.md) — Does a small exporter need a WhatsApp API platform?
