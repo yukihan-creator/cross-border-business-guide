@@ -4,6 +4,12 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## Industry outcomes from six named businesses
+
+[Download the 12 reported metrics](industry-outcomes.csv) · [Read the comparison and selection criteria](../research/field-reports/industry-outcomes/index.md)
+
+Read each value with its unit, channel scope and comparison. The file includes approximate figures, lower bounds and publisher-defined multiples. Keep these separate from the [fictional inquiry event log](../examples/inquiry-events.json).
+
 ## Published observations and feature evidence
 
 | Download | Scope | Read the analysis |
