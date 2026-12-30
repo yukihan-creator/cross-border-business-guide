@@ -10,6 +10,8 @@ A merchant sending a restock offer needs to prove three things before paying for
 
 [Compare wholesale, travel and education inquiries](industry-inquiries/index.md) · [Download synthetic inquiry events](../../examples/inquiry-events.json) · [Recalculate lead counts](../../tools/research-check.mjs)
 
+[Weekday versus weekend read rates](../field-reports/broadcast-weekdays/index.md) · [Check the seven published day totals](../../data/observed-weekdays.csv)
+
 ## From audience selection to a repeat order
 
 1. [Compare five WhatsApp broadcast platforms](../../data/whatsapp-broadcast-tools.csv) using vendor documentation and buyer tests.
