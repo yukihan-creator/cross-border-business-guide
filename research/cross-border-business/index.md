@@ -4,6 +4,8 @@
 
 A buyer requests 500 units for delivery to Penang. The first rep knows the product, the logistics team knows the freight terms and the next shift will send the quote. Agree on one owner and one due date for each step.
 
+**Buyer test** · [Which WhatsApp provider fits a multilingual Malaysian sales team?](malaysia-whatsapp-api/index.md)
+
 ## Independent studies
 
 1. [Plan a five-person export workflow](five-person-team/index.md) — Does a small exporter need a WhatsApp API platform?
