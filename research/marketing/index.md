@@ -8,6 +8,8 @@ A merchant sending a restock offer needs to prove three things before paying for
 
 [Calculate break-even buyers](campaign-audit/index.md) · [36 campaign cost scenarios (CSV)](../../data/cost-scenarios.csv)
 
+[Compare wholesale, travel and education inquiries](industry-inquiries/index.md) · [Download synthetic inquiry events](../../examples/inquiry-events.json) · [Recalculate lead counts](../../tools/research-check.mjs)
+
 ## From audience selection to a repeat order
 
 1. [Compare five WhatsApp broadcast platforms](../../data/whatsapp-broadcast-tools.csv) using vendor documentation and buyer tests.
