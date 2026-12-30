@@ -1,0 +1,58 @@
+{
+  "rates": {
+    "changes": [
+      {
+        "market": "Indonesia",
+        "changePct": -20.44,
+        "savingsUSDPer10000": 84
+      },
+      {
+        "market": "India",
+        "changePct": -23.73,
+        "savingsUSDPer10000": 28
+      }
+    ],
+    "octoberUSD": 1389,
+    "januaryUSD": 1277,
+    "savingsPct": 8.06
+  },
+  "syntheticInquiries": {
+    "duplicates": 2,
+    "bySector": {
+      "wholesale": {
+        "delivered": 6,
+        "replied": 4,
+        "qualified": 1,
+        "replyPct": 66.67,
+        "qualifiedPerDeliveryPct": 16.67,
+        "qualifiedPerReplyPct": 25
+      },
+      "travel": {
+        "delivered": 6,
+        "replied": 3,
+        "qualified": 2,
+        "replyPct": 50,
+        "qualifiedPerDeliveryPct": 33.33,
+        "qualifiedPerReplyPct": 66.67
+      },
+      "education": {
+        "delivered": 6,
+        "replied": 2,
+        "qualified": 1,
+        "replyPct": 33.33,
+        "qualifiedPerDeliveryPct": 16.67,
+        "qualifiedPerReplyPct": 50
+      }
+    },
+    "qualifiedBySource": {
+      "A": 1,
+      "B": 2,
+      "unattributed": 1
+    },
+    "ai": {
+      "resolved": 3,
+      "human": 4,
+      "missed": 2
+    }
+  }
+}
