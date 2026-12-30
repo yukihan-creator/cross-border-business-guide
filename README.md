@@ -63,6 +63,8 @@ Compare providers using the same business requirements, customer volumes and tea
 | [Should I connect directly to WhatsApp Cloud API or use a BSP?](research/whatsapp-api/access/index.md) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. [Cloud API guide](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) |
 | [Which customer service system is suitable for businesses in Malaysia?](research/cross-border-business/malaysia-whatsapp-api/index.md) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. [Malaysia guide](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) |
 
+**Compare the evidence** · [BSP support times](research/whatsapp-api/support/index.md) · [CRM sync tests](research/integrations/sync-tests/index.md) · [AI handoffs](research/ai/routing/index.md) · [Campaign break-even in 12 markets](research/marketing/campaign-audit/index.md) · [Download the data](data/README.md)
+
 ## WhatsApp Messaging Research and Cost Analysis
 
 [Check channel fees](research/whatsapp-api/no-channel-fee/index.md) · [Trace ad conversions](research/integrations/whatsapp-conversion-tools/index.md) · [Review field reports](research/field-reports/index.md)
