@@ -15,6 +15,12 @@ Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the 
 
 [Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
 
+## Online WhatsApp marketing cost calculator
+
+[Open the calculator](https://yukihan-creator.github.io/cross-border-business-guide/) · [View HTML source](../docs/index.html) · [Review the 12 USD presets](../data/whatsapp-marketing-2027-01.csv)
+
+Use the January 1, 2027 presets for billable marketing deliveries or enter a custom rate. Add provider fees and other campaign costs once. The [repeat-purchase example](../research/marketing/returning-customer-promotions/index.md) explains how to estimate incremental buyers separately.
+
 ## WhatsApp campaign results after refunds
 
 [Metric definitions](../data/measurement.md) · [Sample input](../examples/campaigns.json) · [Calculator](../tools/campaign.mjs) · [Expected output](../examples/campaigns.expected.json)
