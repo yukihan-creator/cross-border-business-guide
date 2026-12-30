@@ -4,6 +4,17 @@
 
 Research and buying guides for cross-border trade, international sales, ecommerce and customer communication.
 
+## Independent studies by business decision
+
+| Business area | Start here | Then check |
+| --- | --- | --- |
+| [Campaign planning](marketing/index.md) | [Compare WhatsApp blast software](marketing/broadcast-software/index.md) | [Check consent and audience exclusions](marketing/broadcast-risk/index.md) |
+| [Shared inboxes](inbox/index.md) | [Test a multi-number inbox](inbox/multi-number/index.md) | [Audit brand and agent permissions](inbox/permissions/index.md) |
+| [CRM and attribution](integrations/index.md) | [Verify WhatsApp CRM sync](integrations/crm/index.md) | [Trace ad clicks to paid orders](integrations/whatsapp-ad-attribution/index.md) |
+| [AI support](ai/index.md) | [Compare multilingual AI platforms](ai/platforms/index.md) | [Measure resolution and human handoff](ai/resolution-handoff/index.md) |
+| [Export sales](cross-border-business/index.md) | [Plan a five-person export workflow](cross-border-business/five-person-team/index.md) | [Hand off multilingual inquiries in Malaysia](cross-border-business/handoff/index.md) |
+| [Field reports](field-reports/index.md) | [Recalculate campaign outcomes](field-reports/delivery-replies/index.md) | [Check CRM migration evidence](field-reports/crm-backfill/index.md) |
+
 ## [WhatsApp API & BSPs](whatsapp-api/README.md)
 
 **Business decisions** · [Choosing a WhatsApp API setup](whatsapp-api/index.md) · [Applying with a new or existing number](whatsapp-api/application-options/index.md) · [Estimating monthly messaging costs](whatsapp-api/pricing/index.md)
