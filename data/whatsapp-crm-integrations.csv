@@ -1,0 +1,6 @@
+platform,connection,record,documented_behavior,trial_question,source,reviewed_on
+SaleSmartly,Webhook to external CRM,Customer update,Phone and email and tag changes can trigger notifications,Does the receiver update one existing record when the event repeats?,https://help-en.salesmartly.com/docs/webhook-use,2026-12-30
+Respond.io,HubSpot contact sync,Contact properties,HubSpot creations and changes after activation sync into Respond.io without automatic historical backfill,How will unchanged records be imported?,https://respond.io/help/integrations/hubspot,2026-12-30
+Wati,HubSpot integration,Contact and owner,Two-way contact property and ownership synchronization documented,Which owner wins if both systems update during one shift?,https://support.wati.io/en/articles/12000468-how-to-sync-contacts-and-set-up-lead-routing-between-hubspot-and-wati,2026-12-30
+SleekFlow,HubSpot integration,User mapping,User mapping runs from SleekFlow to HubSpot only,How is a contact from HubSpot assigned inside SleekFlow?,https://help.sleekflow.io/en_US/hubspot-integration,2026-12-30
+HubSpot,WhatsApp Business App coexistence,Conversation history,Up to 180 days of history imported with media placeholders,How will agents retrieve historical attachments?,https://knowledge.hubspot.com/inbox/connect-a-whatsapp-number-to-hubspot-using-coexistence,2026-12-30
