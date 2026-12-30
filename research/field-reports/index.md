@@ -6,6 +6,12 @@ This page is a study protocol. No live customer outcomes have been published her
 
 **Reproduce the refund scenario** · [Metric definitions and calculation steps](../../data/measurement.md) · [Sample data](../../examples/campaigns.json) · [Expected results](../../examples/campaigns.expected.json)
 
+## Secondary analysis of public observations
+
+[Weekday and weekend read rates](broadcast-weekdays/index.md) · [Source rows](../../data/observed-weekdays.csv) · [Reproduction script](../../tools/observed.mjs)
+
+[Education admissions cases](../cross-border-business/education-inquiries/index.md) compare published outcomes with different measurement definitions. These public reports are separate from the simulated exercises below.
+
 ## Independent studies
 
 1. [Recalculate campaign outcomes](delivery-replies/index.md) — Can a campaign with fewer replies generate more orders?
