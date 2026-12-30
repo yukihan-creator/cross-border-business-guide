@@ -1,0 +1,6 @@
+platform,audience_selection,timing,documented_control,buyer_test_not_verified,source,reviewed_on
+SaleSmartly,Filter recipients in a broadcast plan,Plan sending time,Select WhatsApp API and a message template,Can a returning buyer reach the original rep when available?,https://help-en.salesmartly.com/docs/mass-message,2026-12-30
+Wati,Contact attributes and AND/OR filters,Schedule a campaign,Prebuilt and custom segments documented for Pro and Business,Does a new purchase remove a contact before dispatch?,https://support.wati.io/en/articles/11462957-how-to-send-your-first-campaign,2026-12-30
+Respond.io,Segment with field filters,Schedule a broadcast,Custom sending rates require an add-on,Can the quoted plan throttle sends to match agent capacity?,https://respond.io/help/broadcasts/sending-a-simple-broadcast,2026-12-30
+SleekFlow,Contact lists or conditions,Schedule a broadcast,Final audience count determined at send time,How quickly does an external order change the recipient list?,https://help.sleekflow.io/en_US/broadcasts/running-broadcast-campaigns,2026-12-30
+Manychat,List or additional targeting conditions,Schedule a WhatsApp broadcast,Tag contacts based on responses,Can a quote request pause the next promotion?,https://help.manychat.com/en/articles/17742170-broadcasting-in-whatsapp,2026-12-30
