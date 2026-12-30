@@ -4,6 +4,11 @@
 
 This page is a study protocol. No live customer outcomes have been published here. Start with synthetic accounts and an agreed script. Record the product edition, market, test date and account type.
 
+## Independent studies
+
+1. [Recalculate campaign outcomes](delivery-replies/index.md) — Can a campaign with fewer replies generate more orders?
+2. [Check CRM migration evidence](crm-backfill/index.md) — Can a successful connection still leave agents without customer history?
+
 ## What to check
 
 | Decision | Test | Evidence |
