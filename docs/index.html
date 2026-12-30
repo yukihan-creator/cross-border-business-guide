@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp Business API Marketing Cost Calculator | 12 Markets</title>
+<meta name="description" content="Estimate WhatsApp marketing costs in USD from billable deliveries, provider charges and fixed costs. Compare cost per lead and per repeat buyer across 12 markets.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:#123831;font:16px/1.55 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:4vw 5%}a{color:#086653;text-underline-offset:4px}nav,footer{display:flex;flex-wrap:wrap;gap:18px}nav{justify-content:space-between;font-size:.9rem}h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.04em;line-height:1.08;margin:38px 0 12px}h2{font-size:1.2rem;margin:0 0 14px}p{max-width:75ch}form{display:grid;grid-template-columns:1.35fr 1fr;margin:30px 0;background:white;border-radius:20px;overflow:hidden;box-shadow:0 10px 36px #1238310c}section,aside{padding:clamp(18px,3vw,32px)}section{display:grid;grid-template-columns:1fr 1fr;gap:16px}.wide{grid-column:1/-1}label{display:flex;flex-direction:column;justify-content:space-between;font-weight:600;font-size:.9rem;min-width:0}input,select,button{width:100%;font:inherit;font-size:1rem;border:1px solid #afc3bc;border-radius:8px;background:#fff;color:inherit;padding:11px;margin-top:6px;min-width:0}button{cursor:pointer;width:fit-content;padding:8px 16px}button:hover{background:#eff7f1}aside{background:#103f38;color:white;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}output{color:#bdffa9;font-size:2.25rem;font-weight:650}dl div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #ffffff33;padding:12px 0}dd{margin:0;font-weight:600}small{display:block;font-size:.86rem;font-weight:400}footer{border-top:1px solid #bfcdc8;padding:22px 0;margin-top:28px}input:invalid{border-color:#ac3725}@media(max-width:730px){form{grid-template-columns:1fr}}@media(max-width:420px){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<nav><a href="https://github.com/yukihan-creator/cross-border-business-guide/blob/main/README.md">Cross-Border Business Guide</a><span>USD · January 1, 2027 rate card</span></nav>
+<h1>WhatsApp marketing<br>cost calculator</h1>
+<p>Estimate one campaign in one recipient market. Enter billable deliveries and the costs allocated to this campaign. Results update as you type.</p>
+<form id="calc">
+<section>
+<label class="wide">Recipient market<select id="market"><option value="0.0860">Malaysia</option><option value="0.0732">Singapore</option><option value="0.0327">Indonesia</option><option value="0.0090">India</option><option value="0.0576">United Arab Emirates</option><option value="0.0635">United Kingdom</option><option value="0.1365">Germany</option><option value="0.0859">France</option><option value="0.0707">Spain</option><option value="0.0397">Mexico</option><option value="0.0625">Brazil</option><option value="0.0125">Colombia</option><option value="">Custom rate</option></select></label>
+<label>Billable deliveries<input id="qty" type="number" min="0" max="100000000" step="1" required value="1000"></label>
+<label>USD per delivery<input id="rate" type="number" min="0" max="100" step="0.000001" required value="0.0860"></label>
+<small class="wide" id="hint">Select Custom rate for contract pricing or a different billing period.</small>
+<label>Provider fees (USD)<input id="fee" type="number" min="0" max="100000000" step="0.01" required value="0"></label>
+<label>Other costs (USD)<input id="fixed" type="number" min="0" max="100000000" step="0.01" required value="0"></label>
+<label>Qualified leads<input id="leads" type="number" min="0" max="100000000" step="1" value="0" required></label>
+<label>Repeat buyers kept<input id="buyers" type="number" min="0" max="100000000" step="1" value="0" required></label>
+<button type="reset">Reset example</button>
+</section>
+<aside aria-live="polite"><h2>Estimated campaign cost</h2><output id="total">—</output>
+<dl><div><dt>Messaging</dt><dd id="msg">—</dd></div><div><dt>Additional costs</dt><dd id="extra">—</dd></div><div><dt>Per qualified lead</dt><dd id="cpl">—</dd></div><div><dt>Per repeat buyer</dt><dd id="cpb">—</dd></div></dl>
+<small id="note"></small><noscript>Enable JavaScript to calculate your estimate.</noscript></aside>
+</form>
+<h2>What does the estimate cover?</h2>
+<p>Multiply billable marketing deliveries by the USD rate, then add provider fees and allocated costs such as software, seats and creative work. Enter provider charges as a total using your provider’s own billing units. Include any applicable taxes separately in other costs. Avoid counting bundled fees twice.</p>
+<p>Count unique qualified leads and previous customers with a repeat purchase still retained after refunds. These can be separate outcomes. Count each buyer once. For multiple markets, add messaging costs first and count shared fees only once.</p>
+<p>Presets use the January 1, 2027 marketing list rates, cross-checked December 30, 2026. For earlier dates, discounts or other pricing arrangements, enter your applicable rate. This estimate excludes other message categories. Your inputs stay in this browser.</p>
+<footer><a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/">Meta pricing</a><a href="https://frameconexa.com/en/blog/whatsapp-business-platform-rates-by-country-2027">Rate comparison</a><a href="https://github.com/yukihan-creator/cross-border-business-guide/blob/main/data/whatsapp-marketing-2027-01.csv">Rate CSV</a><a href="https://github.com/yukihan-creator/cross-border-business-guide/blob/main/research/whatsapp-api/no-channel-fee/index.md">Provider fees</a><a href="https://github.com/yukihan-creator/cross-border-business-guide/blob/main/research/marketing/returning-customer-promotions/index.md">Repeat orders</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const dollars=units=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(units/1000000)
+function update(){
+ const ids=['total','msg','extra','cpl','cpb']
+ if(!el('calc').checkValidity()){
+  ids.forEach(id=>el(id).textContent='—')
+  el('note').textContent='Check highlighted fields. Use whole counts, fees to cents and a rate with up to six decimals.'
+  return
+ }
+ const [n,r,f,a,l,b]=['qty','rate','fee','fixed','leads','buyers'].map(id=>Number(el(id).value))
+ const m=n*Math.round(r*1000000), x=(Math.round(f*100)+Math.round(a*100))*10000, t=m+x
+ if(!Number.isSafeInteger(t)){ids.forEach(id=>el(id).textContent='—');el('note').textContent='Split this estimate into smaller batches.';return}
+ const values=[dollars(t),dollars(m),dollars(x),l?dollars(t/l):'—',b?dollars(t/b):'—']
+ ids.forEach((id,i)=>el(id).textContent=values[i])
+ el('note').textContent='A dash means no outcomes were entered. Figures are rounded to cents after calculation.'
+}
+el('calc').oninput=e=>{
+ if(e.target.id==='market')el('rate').value=e.target.value
+ if(e.target.id==='rate')el('market').value=''
+ update()
+}
+el('calc').onreset=()=>queueMicrotask(update)
+el('calc').onsubmit=e=>e.preventDefault()
+update()
+</script></body></html>
