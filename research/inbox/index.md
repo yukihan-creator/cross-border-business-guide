@@ -8,6 +8,8 @@ Take one returning buyer through a shift change. A shared inbox is useful when t
 
 [Compare five omnichannel customer service platforms](omnichannel/index.md) · [Channel coverage and sources](../../data/customer-service-platforms.csv)
 
+[Who can see an assigned WhatsApp conversation?](agent-access/index.md) · [Compare eight documented access and routing controls](../../data/product-feature-evidence.csv)
+
 ## Independent studies
 
 1. [Test a multi-number inbox](multi-number/index.md) — Should sales and support share a WhatsApp queue?
