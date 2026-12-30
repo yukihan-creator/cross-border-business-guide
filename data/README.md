@@ -49,3 +49,10 @@ Checked December 29, 2026 against [Meta’s pricing schedule](https://developers
 - **Evidence.** The linked studies cite public documentation. Campaign examples are hypothetical, and the buyer checklists describe tests to run during a trial.
 
 [Check Meta’s current pricing](https://business.whatsapp.com/products/platform-pricing)
+
+## WhatsApp campaign results after refunds
+
+[Metric definitions](../data/measurement.md) · [Sample input](../examples/campaigns.json) · [Calculator](../tools/campaign.mjs) · [Expected output](../examples/campaigns.expected.json)
+
+Run `node tools/campaign.mjs` from the repository root with Node.js. The example compares two fictional campaigns and recalculates the second after five refunds. [Read the worked comparison](../research/field-reports/delivery-replies/index.md).
+
