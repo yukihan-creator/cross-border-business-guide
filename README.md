@@ -110,6 +110,8 @@ For a fair comparison, calculate each provider's total cost using the same messa
 
 [Official WhatsApp Pricing](https://business.whatsapp.com/products/platform-pricing) · [WhatsApp API Cost Breakdown](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing)
 
+[Open the WhatsApp marketing cost calculator](https://yukihan-creator.github.io/cross-border-business-guide/) · [Compare five broadcast platforms](data/whatsapp-broadcast-tools.csv) · [Build an audience](research/marketing/audience-segmentation/index.md) · [Measure repeat purchases](research/marketing/returning-customer-promotions/index.md)
+
 ### WhatsApp Marketing Performance Formulas
 
 [Reproduce a campaign comparison](data/measurement.md) · [Check how refunds change the result](research/field-reports/delivery-replies/index.md)
