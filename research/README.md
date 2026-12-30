@@ -6,6 +6,12 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 [Compare broadcast features](../data/whatsapp-broadcast-tools.csv) · [Segment customers](marketing/audience-segmentation/index.md) · [Estimate spend](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat purchases](marketing/returning-customer-promotions/index.md)
 
+## What does the published evidence show?
+
+- [Are WhatsApp broadcasts read more often on weekdays?](field-reports/broadcast-weekdays/index.md) Recalculate the result from [seven daily aggregates](../data/observed-weekdays.csv) and test sensitivity to Monday.
+- [Do faster education replies mean more enrollments?](cross-border-business/education-inquiries/index.md) Check [channel scope and metric definitions](../data/education-case-evidence.csv) before using a case study.
+- [Which agents can access a buyer’s quote?](inbox/agent-access/index.md) Review [documented product controls](../data/product-feature-evidence.csv) and test the quoted plan.
+
 ## Compare providers, inquiries and costs
 
 | Decision | Study | Evidence |
