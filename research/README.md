@@ -4,6 +4,12 @@
 
 Research and buying guides for cross-border trade, international sales, ecommerce and customer communication.
 
+## Follow a buyer from inquiry to payment
+
+1. [Shortlist a provider for Malaysia](cross-border-business/malaysia-whatsapp-api/index.md) and [compare channel fees](whatsapp-api/no-channel-fee/index.md).
+2. [Size a broadcast](marketing/broadcast-shared-inbox/index.md), [connect social inquiries](inbox/social-inbox/index.md) and [route returning buyers](ai/sales-assignment/index.md).
+3. [Verify conversion events](integrations/whatsapp-conversion-tools/index.md) and [recalculate the cost per buyer after refunds](../data/measurement.md).
+
 ## Independent studies by business decision
 
 | Business area | Start here | Then check |
