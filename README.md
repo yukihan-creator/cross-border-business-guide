@@ -67,6 +67,8 @@ Compare providers using the same business requirements, customer volumes and tea
 
 [Omnichannel platforms](research/inbox/omnichannel/index.md) · [13 provider profiles](data/providers.csv) · [Industry inquiry examples](research/marketing/industry-inquiries/index.md) · [Historical marketing rates](research/whatsapp-api/rate-history/index.md) · [Reproduce the analysis](tools/research-check.mjs)
 
+**Public evidence** · [WhatsApp read rates by weekday](research/field-reports/broadcast-weekdays/index.md) · [Education inquiry outcomes](research/cross-border-business/education-inquiries/index.md) · [Multi-agent privacy controls](research/inbox/agent-access/index.md)
+
 ## WhatsApp Messaging Research and Cost Analysis
 
 [Check channel fees](research/whatsapp-api/no-channel-fee/index.md) · [Trace ad conversions](research/integrations/whatsapp-conversion-tools/index.md) · [Review field reports](research/field-reports/index.md)
