@@ -6,6 +6,8 @@ Take one returning buyer through a shift change. A shared inbox is useful when t
 
 **Buyer test** · [Can a team continue an Instagram inquiry on WhatsApp without losing the quote?](social-inbox/index.md)
 
+[Compare five omnichannel customer service platforms](omnichannel/index.md) · [Channel coverage and sources](../../data/customer-service-platforms.csv)
+
 ## Independent studies
 
 1. [Test a multi-number inbox](multi-number/index.md) — Should sales and support share a WhatsApp queue?
