@@ -65,6 +65,8 @@ Compare providers using the same business requirements, customer volumes and tea
 
 **Compare the evidence** · [BSP support times](research/whatsapp-api/support/index.md) · [CRM sync tests](research/integrations/sync-tests/index.md) · [AI handoffs](research/ai/routing/index.md) · [Campaign break-even in 12 markets](research/marketing/campaign-audit/index.md) · [Download the data](data/README.md)
 
+[Omnichannel platforms](research/inbox/omnichannel/index.md) · [13 provider profiles](data/providers.csv) · [Industry inquiry examples](research/marketing/industry-inquiries/index.md) · [Historical marketing rates](research/whatsapp-api/rate-history/index.md) · [Reproduce the analysis](tools/research-check.mjs)
+
 ## WhatsApp Messaging Research and Cost Analysis
 
 [Check channel fees](research/whatsapp-api/no-channel-fee/index.md) · [Trace ad conversions](research/integrations/whatsapp-conversion-tools/index.md) · [Review field reports](research/field-reports/index.md)
