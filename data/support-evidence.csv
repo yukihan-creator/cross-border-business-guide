@@ -1,0 +1,9 @@
+provider,scope,incident,commitment_type,response,clock_or_channel,source,reviewed_on
+360dialog,Client Regular number,Eligible chat request,First response target,Under 4 hours,Support chat widget,https://docs.360dialog.com/docs/support/response-and-resolution-time,2026-12-30
+360dialog,Client Premium number,Eligible chat request,First response target,Under 30 minutes,Support chat widget,https://docs.360dialog.com/docs/support/response-and-resolution-time,2026-12-30
+360dialog,Partner Premium,Eligible chat request,First response target,Under 1 hour,Support chat widget,https://docs.360dialog.com/docs/support/response-and-resolution-time,2026-12-30
+Wati,Pro,P1 operations halted without workaround,First response SLA,45 minutes,24/7,https://support.wati.io/en/articles/11462989-understanding-support-for-pro-plan-standard,2026-12-30
+Wati,Pro,P2 major impact with workaround,First response SLA,2 hours,24/7,https://support.wati.io/en/articles/11462989-understanding-support-for-pro-plan-standard,2026-12-30
+Twilio,Production support,Business critical,Guaranteed response,3 business hours,Business hours,https://www.twilio.com/en-us/support-plans,2026-12-30
+Twilio,Business support,Business critical,Guaranteed response,1 hour,24/7,https://www.twilio.com/en-us/support-plans,2026-12-30
+Respond.io,Getting Support article,General inquiry,Contact route only,No target in cited guide,Help then Get Support,https://respond.io/help/help-menu/getting-support,2026-12-30
