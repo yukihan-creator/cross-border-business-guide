@@ -4,6 +4,11 @@
 
 Start with a single order and define which system owns each fact. The inbox holds the conversation, the CRM tracks the opportunity and the store records payment and refunds. Confirm how each system identifies a returning customer before enabling automated updates.
 
+## Independent studies
+
+1. [Verify WhatsApp CRM sync](crm/index.md) — Which WhatsApp integration will keep our sales records accurate?
+2. [Trace ad clicks to paid orders](whatsapp-ad-attribution/index.md) — Which ads generate qualified WhatsApp leads?
+
 ## What to check
 
 | Decision | Test | Evidence |
