@@ -6,6 +6,8 @@ Start with a single order and define which system owns each fact. The inbox hold
 
 **Buyer test** · [Do you need an inbox, a CRM or a conversion API?](whatsapp-conversion-tools/index.md)
 
+[Test WhatsApp CRM synchronization](sync-tests/index.md) · [Five CRM connection paths (CSV)](../../data/whatsapp-crm-integrations.csv)
+
 ## Independent studies
 
 1. [Verify WhatsApp CRM sync](crm/index.md) — Which WhatsApp integration will keep our sales records accurate?
