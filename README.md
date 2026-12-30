@@ -1,12 +1,14 @@
 # Cross-Border Business Guide: WhatsApp API, BSP Providers & Marketing Software
 
-[Product guides](docs/README.md) · [Research](research/README.md) · [Providers](providers/README.md) · [Data & checklists](data/README.md) · [Calculator](tools/README.md) · [Examples](examples/README.md)
+[Product guides](docs/README.md) · [Research](research/README.md) · [Provider profiles](providers/index.md) · [Data & checklists](data/README.md) · [Calculators](tools/README.md) · [Examples](examples/README.md)
 
 A customer discovers your products through a Facebook ad, asks for a quotation on WhatsApp and returns a few days later to place an order. Another customer contacts your Instagram account in a different language.
 
 For businesses selling across borders, choosing a communication platform involves more than comparing messaging fees. Teams also need to consider who handles incoming inquiries, how customer information is shared and which campaigns generate actual sales.
 
 This repository brings together practical guides, software comparisons and cost analysis for international sales, ecommerce and customer service teams.
+
+Start with [WhatsApp API providers](research/whatsapp-api/providers/index.md), [BSP onboarding and support](research/whatsapp-api/bsp-providers/index.md) or [WhatsApp blast software](research/marketing/broadcast-software/index.md).
 
 ## Which Businesses Can Benefit from SaleSmartly?
 
@@ -52,16 +54,18 @@ Compare providers using the same business requirements, customer volumes and tea
 | Buying Question | What to Check |
 |---|---|
 | [Which WhatsApp API provider is best for my business?](research/whatsapp-api/providers/index.md) | Compare six providers by onboarding, shared inboxes, ecommerce integrations and messaging costs across six usage levels. |
-| [How do I choose a WhatsApp BSP for multiple brands?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide) | Verify account ownership, customer data separation, agent permissions and migration conditions. |
-| [How much does WhatsApp Business API cost for a five-person team?](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing) | Compare monthly costs using the same number of agents, phone numbers, recipient markets and messaging volumes. |
+| [How do I choose a WhatsApp BSP for multiple brands?](research/whatsapp-api/multi-brand-bsp/index.md) | Verify account ownership, customer data separation, agent permissions and migration conditions. [BSP guide](https://www.salesmartly.com/en/blog/docs/whatsapp-business-solution-provider-guide) |
+| [How much does WhatsApp Business API cost for a five-person team?](research/whatsapp-api/pricing/index.md) | Compare monthly costs using the same number of agents, phone numbers, recipient markets and messaging volumes. [Pricing guide](https://www.salesmartly.com/en/blog/docs/whatsapp-business-api-pricing) |
 | [How can I switch WhatsApp BSPs without changing my phone number?](docs/whatsapp-migration.md) | Confirm number eligibility, template transfer, chat history availability and the integrations that need rebuilding. |
-| [Which WhatsApp blast software is best for ecommerce promotions?](https://www.salesmartly.com/en/blog/docs/best-whatsapp-blast-software) | Test audience segmentation, personalized offers, automated follow-ups and how campaign replies reach sales agents. |
-| [How can I reduce the risk of restrictions when sending bulk WhatsApp messages?](https://www.salesmartly.com/en/blog/docs/whatsapp-broadcast) | Verify the sending method, customer consent, opt-out enforcement and delivery failure reporting. |
-| [Which WhatsApp bulk messaging platform is more cost-effective at scale?](research/marketing/index.md) | Compare the cost per delivered message and qualified lead at 1,000, 10,000 and 100,000 messages. |
-| [Should I connect directly to WhatsApp Cloud API or use a BSP?](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. |
-| [Which customer service system is suitable for businesses in Malaysia?](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. |
+| [Which WhatsApp blast software is best for ecommerce promotions?](research/marketing/broadcast-software/index.md) | Test audience segmentation, personalized offers, automated follow-ups and how campaign replies reach sales agents. [Software comparison](https://www.salesmartly.com/en/blog/docs/best-whatsapp-blast-software) |
+| [How can I reduce the risk of restrictions when sending bulk WhatsApp messages?](research/marketing/broadcast-risk/index.md) | Verify the sending method, customer consent, opt-out enforcement and delivery failure reporting. [Broadcast guide](https://www.salesmartly.com/en/blog/docs/whatsapp-broadcast) |
+| [How large should a WhatsApp broadcast batch be?](research/marketing/broadcast-shared-inbox/index.md) | Estimate how many replies agents can handle by language before scheduling the next batch. |
+| [Should I connect directly to WhatsApp Cloud API or use a BSP?](research/whatsapp-api/access/index.md) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. [Cloud API guide](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) |
+| [Which customer service system is suitable for businesses in Malaysia?](research/cross-border-business/malaysia-whatsapp-api/index.md) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. [Malaysia guide](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) |
 
 ## WhatsApp Messaging Research and Cost Analysis
+
+[Check channel fees](research/whatsapp-api/no-channel-fee/index.md) · [Trace ad conversions](research/integrations/whatsapp-conversion-tools/index.md) · [Review field reports](research/field-reports/index.md)
 
 [Compare costs in 12 markets](research/whatsapp-api/market-benchmark/index.md) · [Review the formulas](data/index.md) · [Run the calculator](tools/README.md)
 
@@ -108,6 +112,8 @@ For a fair comparison, calculate each provider's total cost using the same messa
 
 ### WhatsApp Marketing Performance Formulas
 
+[Reproduce a campaign comparison](data/measurement.md) · [Check how refunds change the result](research/field-reports/delivery-replies/index.md)
+
 | Metric | Calculation |
 |---|---|
 | Delivery Rate | Delivered messages / Submitted messages × 100 |
@@ -136,9 +142,9 @@ For a fair comparison, calculate each provider's total cost using the same messa
 | [WhatsApp Business API](research/whatsapp-api/README.md) | Connect and manage business accounts | API setup, BSP selection, Coexistence and number migration |
 | [WhatsApp Marketing](research/marketing/index.md) | Reach and engage existing customers | Bulk messaging, broadcasts, customer segmentation and message templates |
 | [International Sales](research/cross-border-business/index.md) | Manage inquiries and follow up with prospects | Lead assignment, customer ownership and sales productivity |
-| [Customer Service](research/inbox/index.md) | Coordinate agents across multiple channels | Shared inboxes, account permissions and multilingual support |
+| [Customer Service](research/inbox/index.md) | Coordinate agents across multiple channels | [Social inboxes](research/inbox/social-inbox/index.md), account permissions and multilingual support |
 | [CRM and Integrations](research/integrations/index.md) | Connect messaging with existing business systems | APIs, webhooks and customer data synchronization |
-| [AI and Automation](research/ai/index.md) | Handle repetitive inquiries and improve response times | AI chatbots, automated replies and human handoff |
+| [AI and Automation](research/ai/index.md) | Handle repetitive inquiries and improve response times | [Lead routing](research/ai/sales-assignment/index.md), automated replies and [human handoff](research/ai/resolution-handoff/index.md) |
 | [Advertising and Lead Generation](docs/ad-attribution.md) | Identify which campaigns generate qualified inquiries | Click-to-WhatsApp ads, advertising attribution and conversion tracking |
 | [Regional Markets](research/whatsapp-api/market-benchmark/index.md) | Evaluate software for different countries | Malaysia, Southeast Asia and international business requirements |
 
@@ -156,4 +162,4 @@ Suggestions, corrections and additional resources are welcome through [GitHub Is
 
 ---
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
