@@ -6,6 +6,14 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 [Compare broadcast features](../data/whatsapp-broadcast-tools.csv) · [Segment customers](marketing/audience-segmentation/index.md) · [Estimate spend](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat purchases](marketing/returning-customer-promotions/index.md)
 
+## Compare providers, inquiries and costs
+
+| Decision | Study | Evidence |
+| --- | --- | --- |
+| Which inbox can handle a cross-channel quote? | [Omnichannel platforms](inbox/omnichannel/index.md) | [Five vendor guides](../data/customer-service-platforms.csv) |
+| Why can more replies yield fewer qualified buyers? | [Three industry examples](marketing/industry-inquiries/index.md) | [Synthetic event log](../examples/inquiry-events.json) |
+| What changes in the next rate card? | [October 2026 versus January 2027](whatsapp-api/rate-history/index.md) | [Reproduce the comparison](../tools/research-check.mjs) |
+
 ## Evidence for buying decisions
 
 | Question | Research | Download |
