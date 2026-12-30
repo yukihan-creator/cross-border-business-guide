@@ -14,6 +14,8 @@ A provider may supply the connection, the interface agents use, or both. Compare
 
 [Compare five WhatsApp broadcast tools by documented feature](../data/whatsapp-broadcast-tools.csv) · [Run a four-contact segmentation test](../research/marketing/audience-segmentation/index.md)
 
+[Download the 13-provider directory](../data/providers.csv) · [Review documented channel coverage](../data/customer-service-platforms.csv) · [Compare omnichannel workspaces](../research/inbox/omnichannel/index.md)
+
 ## Provider profiles by use case
 
 Choose a starting point based on the job you need to test. Some products cover several roles.
