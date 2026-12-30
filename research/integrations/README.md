@@ -10,3 +10,9 @@
 - **Failure recovery** — Hold a simulated update and deliver it after a newer one.
 
 [API access options](../whatsapp-api/access/index.md) → [Onboarding checks](../whatsapp-api/application-options/index.md)
+
+## Independent studies
+
+1. [Verify WhatsApp CRM sync](crm/index.md) — Which WhatsApp integration will keep our sales records accurate?
+2. [Trace ad clicks to paid orders](whatsapp-ad-attribution/index.md) — Which ads generate qualified WhatsApp leads?
+
