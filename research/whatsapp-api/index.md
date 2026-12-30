@@ -14,6 +14,8 @@ Start with one customer conversation your team handles every day. Where does the
 
 [Compare WhatsApp BSP support times](support/index.md) · [Support plans and incident scope (CSV)](../../data/support-evidence.csv)
 
+[Historical WhatsApp marketing rate changes](rate-history/index.md) · [October 2026 USD data](../../data/whatsapp-marketing-2026-10.csv) · [Reproduce the comparison](../../tools/research-check.mjs)
+
 ## How to compare two quotes
 
 Use the [WhatsApp buyer checklist (CSV)](../../data/whatsapp-buyer-tests.csv) to record the same tests for each provider. Suppose five sales reps handle inquiries from Malaysia and Singapore. A buyer asks for a quote on Monday and returns on Friday to change the order.
