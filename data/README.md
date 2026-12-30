@@ -4,6 +4,12 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## WhatsApp broadcast software and campaign budgets
+
+[Download the five-platform feature comparison](whatsapp-broadcast-tools.csv) · [Run the segmentation test](../research/marketing/audience-segmentation/index.md) · [Open the calculator](https://yukihan-creator.github.io/cross-border-business-guide/)
+
+The CSV records documented targeting, scheduling and workflow controls. The buyer test column contains questions for a demo. Plan eligibility can change. Check the source URL in each row before purchasing.
+
 ## WhatsApp BSP pricing CSV
 
 [View or download whatsapp-bsp-pricing.csv](whatsapp-bsp-pricing.csv) · 4 providers · 20 fee records · Checked December 29, 2026
