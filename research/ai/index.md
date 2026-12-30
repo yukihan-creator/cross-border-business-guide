@@ -6,6 +6,8 @@ Give automation a defined set of questions it can answer from approved material.
 
 **Buyer test** · [Should an AI assistant assign a WhatsApp lead to the previous sales rep?](sales-assignment/index.md)
 
+[Check AI handoffs after a correction](routing/index.md) · [Five AI workflows (CSV)](../../data/ai-customer-service.csv)
+
 ## Independent studies
 
 1. [Compare multilingual AI platforms](platforms/index.md) — Which chatbot can handle multilingual ecommerce questions?
