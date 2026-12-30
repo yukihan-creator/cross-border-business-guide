@@ -4,6 +4,8 @@
 
 This page is a study protocol. No live customer outcomes have been published here. Start with synthetic accounts and an agreed script. Record the product edition, market, test date and account type.
 
+**Reproduce the refund scenario** · [Metric definitions and calculation steps](../../data/measurement.md) · [Sample data](../../examples/campaigns.json) · [Expected results](../../examples/campaigns.expected.json)
+
 ## Independent studies
 
 1. [Recalculate campaign outcomes](delivery-replies/index.md) — Can a campaign with fewer replies generate more orders?
