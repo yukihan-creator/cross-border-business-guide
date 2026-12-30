@@ -4,6 +4,8 @@
 
 Give automation a defined set of questions it can answer from approved material. Route exceptions to a named team with the original request, order reference and language still visible.
 
+**Buyer test** · [Should an AI assistant assign a WhatsApp lead to the previous sales rep?](sales-assignment/index.md)
+
 ## Independent studies
 
 1. [Compare multilingual AI platforms](platforms/index.md) — Which chatbot can handle multilingual ecommerce questions?
