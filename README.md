@@ -63,11 +63,21 @@ Compare providers using the same business requirements, customer volumes and tea
 | [Should I connect directly to WhatsApp Cloud API or use a BSP?](research/whatsapp-api/access/index.md) | Check whether your existing CRM can handle two-way messaging, agent assignment and ongoing technical maintenance. [Cloud API guide](https://www.salesmartly.com/en/blog/docs/whatsapp-cloud-api-vs-whatsapp-business-api) |
 | [Which customer service system is suitable for businesses in Malaysia?](research/cross-border-business/malaysia-whatsapp-api/index.md) | Test English, Bahasa Malaysia and Chinese conversations, local number support, billing options and technical assistance. [Malaysia guide](https://www.salesmartly.com/en/blog/docs/malaysia-customer-service-system-guide) |
 
-**Compare the evidence** · [BSP support times](research/whatsapp-api/support/index.md) · [CRM sync tests](research/integrations/sync-tests/index.md) · [AI handoffs](research/ai/routing/index.md) · [Campaign break-even in 12 markets](research/marketing/campaign-audit/index.md) · [Download the data](data/README.md)
+## WhatsApp case studies by industry
 
-[Omnichannel platforms](research/inbox/omnichannel/index.md) · [13 provider profiles](data/providers.csv) · [Industry inquiry examples](research/marketing/industry-inquiries/index.md) · [Historical marketing rates](research/whatsapp-api/rate-history/index.md) · [Reproduce the analysis](tools/research-check.mjs)
+| Business question | Case study | What to verify |
+| --- | --- | --- |
+| Can a shopper continue a quote across channels? | [Cross-border ecommerce](research/cross-border-business/ecommerce/index.md) | Shipping quotes, delivery rates and attributed sales |
+| Which trade show leads are ready for a quote? | [B2B export sales](research/cross-border-business/export-b2b/index.md) | Response rates, unique buyers and purchase orders |
+| Do calls and automatic routing lead to bookings? | [Travel and hospitality](research/cross-border-business/travel/index.md) | Call participation, handoffs and paid bookings |
 
-**Public evidence** · [WhatsApp read rates by weekday](research/field-reports/broadcast-weekdays/index.md) · [Education inquiry outcomes](research/cross-border-business/education-inquiries/index.md) · [Multi-agent privacy controls](research/inbox/agent-access/index.md)
+[Compare six businesses](research/field-reports/industry-outcomes/index.md) · [Download 12 reported metrics](data/industry-outcomes.csv)
+
+### Related research and tools
+
+- **Platform selection** · [13 provider profiles](data/providers.csv) · [Omnichannel platforms](research/inbox/omnichannel/index.md) · [BSP support times](research/whatsapp-api/support/index.md) · [Multi-agent privacy controls](research/inbox/agent-access/index.md)
+- **Operations** · [CRM sync tests](research/integrations/sync-tests/index.md) · [AI handoffs](research/ai/routing/index.md) · [WhatsApp read rates by weekday](research/field-reports/broadcast-weekdays/index.md) · [Education inquiry outcomes](research/cross-border-business/education-inquiries/index.md)
+- **Cost and measurement** · [Campaign break-even in 12 markets](research/marketing/campaign-audit/index.md) · [Historical marketing rates](research/whatsapp-api/rate-history/index.md) · [Synthetic inquiry examples](research/marketing/industry-inquiries/index.md) · [Reproduce the analysis](tools/research-check.mjs) · [Download the data](data/README.md)
 
 ## WhatsApp Messaging Research and Cost Analysis
 
