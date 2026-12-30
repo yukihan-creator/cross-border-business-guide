@@ -2,6 +2,8 @@
 
 [Marketing research](../index.md) · [Fictional events](../../../examples/inquiry-events.json) · [Reproduce the results](../../../tools/research-check.mjs) · [Expected JSON](../../../examples/research.expected.json)
 
+**Looking for actual business results?** [Review six named companies](../../field-reports/industry-outcomes/index.md) or [download the source table](../../../data/industry-outcomes.csv). The exercise on this page uses fictional events to teach the formulas.
+
 ## Which campaign produced more sales opportunities?
 
 In this seven-day teaching example, wholesale gets the most replies and travel generates the most qualified inquiries. All 18 recipients are fictional. The tiny sample illustrates denominator choices and provides no industry benchmark.
