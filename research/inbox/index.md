@@ -4,6 +4,11 @@
 
 Take one returning buyer through a shift change. A shared inbox is useful when the second agent can locate the current quote, identify the right sender and see who owns the next action. Test with ordinary agent accounts as well as an administrator.
 
+## Independent studies
+
+1. [Test a multi-number inbox](multi-number/index.md) — Should sales and support share a WhatsApp queue?
+2. [Audit brand and agent permissions](permissions/index.md) — Can two brands safely share one customer service workspace?
+
 ## What to check
 
 | Decision | Test | Evidence |
