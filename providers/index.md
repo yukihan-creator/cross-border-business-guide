@@ -12,6 +12,17 @@ A provider may supply the connection, the interface agents use, or both. Compare
 | [Twilio](https://www.twilio.com/en-us/whatsapp/pricing) | Developers adding WhatsApp to an existing application | Track billable inbound and outbound traffic. Quote the agent interface separately. |
 | [360dialog](https://360dialog.com/pricing?product=whatsapp-api) | Teams budgeting API access by phone number | Price the second sender, support requirements and an early cancellation. |
 
+## Provider profiles by use case
+
+Choose a starting point based on the job you need to test. Some products cover several roles.
+
+| Buying question | Profiles |
+| --- | --- |
+| Who will build and operate the API connection? | [Meta Cloud API](meta/index.md) · [Twilio](twilio/index.md) · [360dialog](360dialog/index.md) · [Infobip](infobip/index.md) · [Alibaba Cloud](alibaba-cloud/index.md) |
+| How will agents manage replies across numbers? | [SaleSmartly](salesmartly.md) · [Respond.io](respond-io/index.md) · [Chatwoot](chatwoot/index.md) |
+| How will we schedule, segment and follow up? | [Wati](wati/index.md) · [SleekFlow](sleekflow/index.md) · [Manychat](manychat/index.md) |
+| Where will contact and order updates live? | [HubSpot](hubspot/index.md) · [Zapier](zapier/index.md) |
+
 ## How to narrow the list
 
 - **Using the Business App today?** [Check number eligibility](../research/whatsapp-api/application-options/index.md) before planning a cutover.
