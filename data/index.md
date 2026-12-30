@@ -2,6 +2,15 @@
 
 [Downloads](README.md) · [Market study](../research/whatsapp-api/market-benchmark/index.md) · [Home](../README.md)
 
+## Reading the decision tables
+
+- [Support plans and incident scope](support-evidence.csv) — Compare the clock, severity and requester role before using response targets. [Compare WhatsApp BSP support times](../research/whatsapp-api/support/index.md).
+- [Five CRM connection paths](whatsapp-crm-integrations.csv) — Record types and direction matter. The last question is a test for the buyer. [Test WhatsApp CRM synchronization](../research/integrations/sync-tests/index.md).
+- [Five AI workflows](ai-customer-service.csv) — Each row documents a specific stage. No measured performance is claimed. [Check AI handoffs after a correction](../research/ai/routing/index.md).
+- [36 campaign cost scenarios](cost-scenarios.csv) — Round total spend divided by positive contribution per incremental buyer up to a whole buyer. [Calculate break-even buyers](../research/marketing/campaign-audit/index.md).
+
+Run `node tools/check-scenarios.mjs` from the repository root to [check the January 2027 snapshot](../tools/check-scenarios.mjs). The check covers the 12 input markets, all three delivery volumes and the break-even calculation. It cannot confirm whether the rate card is still current.
+
 ## Which file answers your question?
 
 | Question | Unit of analysis | File |
