@@ -4,6 +4,11 @@
 
 A buyer requests 500 units for delivery to Penang. The first rep knows the product, the logistics team knows the freight terms and the next shift will send the quote. Agree on one owner and one due date for each step.
 
+## Independent studies
+
+1. [Plan a five-person export workflow](five-person-team/index.md) — Does a small exporter need a WhatsApp API platform?
+2. [Hand off multilingual inquiries in Malaysia](handoff/index.md) — How should a Malaysia team hand an inquiry to an overseas sales rep?
+
 ## What to check
 
 | Decision | Test | Evidence |
