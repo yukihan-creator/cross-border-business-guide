@@ -12,6 +12,8 @@ Start with one customer conversation your team handles every day. Where does the
 
 **Buyer test** · [What does “no additional channel fee” cover?](no-channel-fee/index.md)
 
+[Compare WhatsApp BSP support times](support/index.md) · [Support plans and incident scope (CSV)](../../data/support-evidence.csv)
+
 ## How to compare two quotes
 
 Use the [WhatsApp buyer checklist (CSV)](../../data/whatsapp-buyer-tests.csv) to record the same tests for each provider. Suppose five sales reps handle inquiries from Malaysia and Singapore. A buyer asks for a quote on Monday and returns on Friday to change the order.
