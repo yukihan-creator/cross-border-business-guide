@@ -19,3 +19,10 @@ In the first example, $86 of fees requires 18 unique qualified buyers at $5 each
 Assume 18 buyers request a quote and four place paid orders. If one order is fully refunded, three orders remain. The message-only spend per retained order is $86 ÷ 3 = $28.67. A gross profit of $25 per retained order yields $75, leaving an $11 shortfall before labor or software.
 
 These examples use synthetic outcomes. A reply, a qualified inquiry and a paid order are different events.
+
+## WhatsApp campaign results after refunds
+
+[Metric definitions](../data/measurement.md) · [Sample input](../examples/campaigns.json) · [Calculator](../tools/campaign.mjs) · [Expected output](../examples/campaigns.expected.json)
+
+Run `node tools/campaign.mjs` from the repository root with Node.js. The example compares two fictional campaigns and recalculates the second after five refunds. [Read the worked comparison](../research/field-reports/delivery-replies/index.md).
+
