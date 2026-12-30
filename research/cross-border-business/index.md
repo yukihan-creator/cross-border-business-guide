@@ -6,6 +6,8 @@ A buyer requests 500 units for delivery to Penang. The first rep knows the produ
 
 **Buyer test** · [Which WhatsApp provider fits a multilingual Malaysian sales team?](malaysia-whatsapp-api/index.md)
 
+[Education admissions across time zones](education-inquiries/index.md) · [Review the five reported metrics](../../data/education-case-evidence.csv)
+
 ## Independent studies
 
 1. [Plan a five-person export workflow](five-person-team/index.md) — Does a small exporter need a WhatsApp API platform?
