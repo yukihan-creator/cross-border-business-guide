@@ -6,6 +6,16 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 [Compare broadcast features](../data/whatsapp-broadcast-tools.csv) · [Segment customers](marketing/audience-segmentation/index.md) · [Estimate spend](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat purchases](marketing/returning-customer-promotions/index.md)
 
+## Industry case studies
+
+[Six-business evidence review](field-reports/industry-outcomes/index.md) · [Source table](../data/industry-outcomes.csv)
+
+| Sector | Start with | Then check |
+| --- | --- | --- |
+| Ecommerce | [International shipping quotes and retail campaigns](cross-border-business/ecommerce/index.md) | [Repeat purchase measurement](marketing/returning-customer-promotions/index.md) |
+| B2B trade | [Export inquiries and trade fairs](cross-border-business/export-b2b/index.md) | [CRM ownership](integrations/sync-tests/index.md) |
+| Travel | [Booking calls and guest support](cross-border-business/travel/index.md) | [Multilingual handoffs](cross-border-business/handoff/index.md) |
+
 ## What does the published evidence show?
 
 - [Are WhatsApp broadcasts read more often on weekdays?](field-reports/broadcast-weekdays/index.md) Recalculate the result from [seven daily aggregates](../data/observed-weekdays.csv) and test sensitivity to Monday.
