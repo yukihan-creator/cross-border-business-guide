@@ -4,6 +4,16 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## Platform profiles and rate history
+
+| File | What it covers | How to use it |
+| --- | --- | --- |
+| [Provider directory](providers.csv) | 13 products and services, one role per row | Separate API access, shared inboxes and connectors before shortlisting. |
+| [Omnichannel customer service platforms](customer-service-platforms.csv) | Five vendor guides with channel examples | [Test a cross-channel handoff](../research/inbox/omnichannel/index.md). |
+| [October 2026 marketing rates](whatsapp-marketing-2026-10.csv) | 12 USD recipient markets | [Compare October and January pricing](../research/whatsapp-api/rate-history/index.md). |
+
+The provider role describes a buying use case. Verify any required certification separately. A missing channel in the sample does not establish that a product lacks it. Vendor links and review dates are included in each table.
+
 ## Evidence for buying decisions
 
 | Question | Research | Download |
