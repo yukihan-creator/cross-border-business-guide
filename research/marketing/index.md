@@ -12,6 +12,8 @@ A merchant sending a restock offer needs to prove three things before paying for
 
 [Weekday versus weekend read rates](../field-reports/broadcast-weekdays/index.md) · [Check the seven published day totals](../../data/observed-weekdays.csv)
 
+[Reported campaign outcomes from six companies](../field-reports/industry-outcomes/index.md) · [Trade fair lead comparisons](../cross-border-business/export-b2b/index.md) · [Retail attribution](../cross-border-business/ecommerce/index.md)
+
 ## From audience selection to a repeat order
 
 1. [Compare five WhatsApp broadcast platforms](../../data/whatsapp-broadcast-tools.csv) using vendor documentation and buyer tests.
