@@ -4,6 +4,8 @@
 
 Start with a single order and define which system owns each fact. The inbox holds the conversation, the CRM tracks the opportunity and the store records payment and refunds. Confirm how each system identifies a returning customer before enabling automated updates.
 
+**Buyer test** · [Do you need an inbox, a CRM or a conversion API?](whatsapp-conversion-tools/index.md)
+
 ## Independent studies
 
 1. [Verify WhatsApp CRM sync](crm/index.md) — Which WhatsApp integration will keep our sales records accurate?
