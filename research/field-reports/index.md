@@ -6,6 +6,12 @@ This page is a study protocol. No live customer outcomes have been published her
 
 **Reproduce the refund scenario** · [Metric definitions and calculation steps](../../data/measurement.md) · [Sample data](../../examples/campaigns.json) · [Expected results](../../examples/campaigns.expected.json)
 
+## Six companies across three industries
+
+[Compare reported outcomes](industry-outcomes/index.md) · [Download the source table](../../data/industry-outcomes.csv)
+
+The review separates [retail attribution](../cross-border-business/ecommerce/index.md), [export lead quality](../cross-border-business/export-b2b/index.md) and [travel booking operations](../cross-border-business/travel/index.md). Each result is tied to its original publisher and comparison.
+
 ## Secondary analysis of public observations
 
 [Weekday and weekend read rates](broadcast-weekdays/index.md) · [Source rows](../../data/observed-weekdays.csv) · [Reproduction script](../../tools/observed.mjs)
