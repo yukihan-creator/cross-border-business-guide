@@ -2,6 +2,12 @@
 
 [Market rates](../data/whatsapp-marketing-2027-01.csv) · [Full study](../research/whatsapp-api/market-benchmark/index.md) · [Calculator](../tools/benchmark.mjs)
 
+## Industry inquiry examples
+
+[Input events](inquiry-events.json) · [Expected results](research.expected.json) · [Script](../tools/research-check.mjs) · [Industry cases](../research/marketing/industry-inquiries/index.md)
+
+Run `node tools/research-check.mjs` at the repository root. The example uses fictional lead IDs in a single seven-day cohort. Each lead has one sector and one source label. A null source stays unattributed. The three stages are delivered, replied and qualified. Reply outcomes distinguish automated resolution, human handoff and missed requests. The separate rate section uses published list prices.
+
 ## Compare one quote across markets
 
 Run these commands from the repository root with Node.js 18 or later. Each produces one data row. Compare them in order with [the expected output](marketing.expected.csv).
