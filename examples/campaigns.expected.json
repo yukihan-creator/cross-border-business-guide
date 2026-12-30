@@ -1,0 +1,26 @@
+[
+  {
+    "campaign": "offer",
+    "deliveryPct": 80,
+    "replyPct": 10,
+    "retainedBuyers": 8,
+    "retainedPctOfRespondents": 10,
+    "costPerRetainedBuyerUSD": 30
+  },
+  {
+    "campaign": "reminder",
+    "deliveryPct": 90,
+    "replyPct": 4,
+    "retainedBuyers": 12,
+    "retainedPctOfRespondents": 33.33,
+    "costPerRetainedBuyerUSD": 20
+  },
+  {
+    "campaign": "reminder_refund_scenario",
+    "deliveryPct": 90,
+    "replyPct": 4,
+    "retainedBuyers": 7,
+    "retainedPctOfRespondents": 19.44,
+    "costPerRetainedBuyerUSD": 34.29
+  }
+]
