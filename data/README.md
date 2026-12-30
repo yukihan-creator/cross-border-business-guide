@@ -4,6 +4,16 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## Published observations and feature evidence
+
+| Download | Scope | Read the analysis |
+| --- | --- | --- |
+| [Weekday observations](observed-weekdays.csv) | Seven aggregate rows covering 24,499 accepted messages. Read percentages are rounded at source. | [Weekdays versus weekends](../research/field-reports/broadcast-weekdays/index.md) |
+| [Education cases](education-case-evidence.csv) | Five reported outcomes from three organizations. Channel scope varies. | [Admissions response and qualification](../research/cross-border-business/education-inquiries/index.md) |
+| [Product evidence](product-feature-evidence.csv) | Eight controls across four platforms. Trial questions are untested. | [WhatsApp agent permissions](../research/inbox/agent-access/index.md) |
+
+Each file includes source links and a review date. [Recalculate the weekday comparison](../tools/observed.mjs) using the published aggregates.
+
 ## Platform profiles and rate history
 
 | File | What it covers | How to use it |
