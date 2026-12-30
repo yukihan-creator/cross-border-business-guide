@@ -10,3 +10,9 @@
 - **Language coverage** — Switch from Malay to English and quote a price before freight.
 
 [Multi-brand acceptance test](../whatsapp-api/multi-brand-bsp/index.md) → [Provider comparison](../whatsapp-api/providers/index.md)
+
+## Independent studies
+
+1. [Test a multi-number inbox](multi-number/index.md) — Should sales and support share a WhatsApp queue?
+2. [Audit brand and agent permissions](permissions/index.md) — Can two brands safely share one customer service workspace?
+
