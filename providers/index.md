@@ -12,6 +12,8 @@ A provider may supply the connection, the interface agents use, or both. Compare
 | [Twilio](https://www.twilio.com/en-us/whatsapp/pricing) | Developers adding WhatsApp to an existing application | Track billable inbound and outbound traffic. Quote the agent interface separately. |
 | [360dialog](https://360dialog.com/pricing?product=whatsapp-api) | Teams budgeting API access by phone number | Price the second sender, support requirements and an early cancellation. |
 
+[Compare five WhatsApp broadcast tools by documented feature](../data/whatsapp-broadcast-tools.csv) · [Run a four-contact segmentation test](../research/marketing/audience-segmentation/index.md)
+
 ## Provider profiles by use case
 
 Choose a starting point based on the job you need to test. Some products cover several roles.
