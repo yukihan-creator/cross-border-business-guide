@@ -15,6 +15,10 @@ Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the 
 
 [Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
 
+## Recalculate observed WhatsApp read rates
+
+Run `node tools/observed.mjs` from the repository root with Node.js 18 or newer. The [script](observed.mjs) weights [published day rows](../data/observed-weekdays.csv) by accepted messages and omits one weekday at a time. It checks that the total volume and rounded percentages reconcile with the source. [Read the findings](../research/field-reports/broadcast-weekdays/index.md) for sample limits and denominators.
+
 ## Rate changes and inquiry quality
 
 Run `node tools/research-check.mjs` with Node.js 18 or later from the repository root. No packages or network access are needed. [Source](research-check.mjs) · [Expected output](../examples/research.expected.json)
