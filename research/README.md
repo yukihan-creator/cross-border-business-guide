@@ -6,6 +6,17 @@ Research and buying guides for cross-border trade, international sales, ecommerc
 
 [Compare broadcast features](../data/whatsapp-broadcast-tools.csv) · [Segment customers](marketing/audience-segmentation/index.md) · [Estimate spend](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat purchases](marketing/returning-customer-promotions/index.md)
 
+## Evidence for buying decisions
+
+| Question | Research | Download |
+| --- | --- | --- |
+| Who responds during a weekend outage? | [Compare WhatsApp BSP support times](whatsapp-api/support/index.md) | [Support plans and incident scope](../data/support-evidence.csv) |
+| Will ownership survive a CRM change? | [Test WhatsApp CRM synchronization](integrations/sync-tests/index.md) | [Five CRM connection paths](../data/whatsapp-crm-integrations.csv) |
+| Can a rep see the corrected order? | [Check AI handoffs after a correction](ai/routing/index.md) | [Five AI workflows](../data/ai-customer-service.csv) |
+| How many extra buyers cover the spend? | [Calculate break-even buyers](marketing/campaign-audit/index.md) | [36 campaign cost scenarios](../data/cost-scenarios.csv) |
+
+Vendor documentation is linked in each evidence row. Tests describe what to verify during a demo. The cost scenarios use the January 2027 rate card with illustrative margins.
+
 ## Follow a buyer from inquiry to payment
 
 1. [Shortlist a provider for Malaysia](cross-border-business/malaysia-whatsapp-api/index.md) and [compare channel fees](whatsapp-api/no-channel-fee/index.md).
