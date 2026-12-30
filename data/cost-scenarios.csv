@@ -1,0 +1,37 @@
+market,effective_from,usd_per_marketing_delivery,billable_deliveries,messaging_usd,assumed_fixed_usd,total_usd,assumed_contribution_per_incremental_buyer_usd,min_incremental_buyers,source_file
+Malaysia,2027-01-01,0.0860,1000,86.00,100.00,186.00,10.00,19,whatsapp-marketing-2027-01.csv
+Malaysia,2027-01-01,0.0860,10000,860.00,100.00,960.00,10.00,96,whatsapp-marketing-2027-01.csv
+Malaysia,2027-01-01,0.0860,100000,8600.00,100.00,8700.00,10.00,870,whatsapp-marketing-2027-01.csv
+Singapore,2027-01-01,0.0732,1000,73.20,100.00,173.20,10.00,18,whatsapp-marketing-2027-01.csv
+Singapore,2027-01-01,0.0732,10000,732.00,100.00,832.00,10.00,84,whatsapp-marketing-2027-01.csv
+Singapore,2027-01-01,0.0732,100000,7320.00,100.00,7420.00,10.00,742,whatsapp-marketing-2027-01.csv
+Indonesia,2027-01-01,0.0327,1000,32.70,100.00,132.70,10.00,14,whatsapp-marketing-2027-01.csv
+Indonesia,2027-01-01,0.0327,10000,327.00,100.00,427.00,10.00,43,whatsapp-marketing-2027-01.csv
+Indonesia,2027-01-01,0.0327,100000,3270.00,100.00,3370.00,10.00,337,whatsapp-marketing-2027-01.csv
+India,2027-01-01,0.0090,1000,9.00,100.00,109.00,10.00,11,whatsapp-marketing-2027-01.csv
+India,2027-01-01,0.0090,10000,90.00,100.00,190.00,10.00,19,whatsapp-marketing-2027-01.csv
+India,2027-01-01,0.0090,100000,900.00,100.00,1000.00,10.00,100,whatsapp-marketing-2027-01.csv
+United Arab Emirates,2027-01-01,0.0576,1000,57.60,100.00,157.60,10.00,16,whatsapp-marketing-2027-01.csv
+United Arab Emirates,2027-01-01,0.0576,10000,576.00,100.00,676.00,10.00,68,whatsapp-marketing-2027-01.csv
+United Arab Emirates,2027-01-01,0.0576,100000,5760.00,100.00,5860.00,10.00,586,whatsapp-marketing-2027-01.csv
+United Kingdom,2027-01-01,0.0635,1000,63.50,100.00,163.50,10.00,17,whatsapp-marketing-2027-01.csv
+United Kingdom,2027-01-01,0.0635,10000,635.00,100.00,735.00,10.00,74,whatsapp-marketing-2027-01.csv
+United Kingdom,2027-01-01,0.0635,100000,6350.00,100.00,6450.00,10.00,645,whatsapp-marketing-2027-01.csv
+Germany,2027-01-01,0.1365,1000,136.50,100.00,236.50,10.00,24,whatsapp-marketing-2027-01.csv
+Germany,2027-01-01,0.1365,10000,1365.00,100.00,1465.00,10.00,147,whatsapp-marketing-2027-01.csv
+Germany,2027-01-01,0.1365,100000,13650.00,100.00,13750.00,10.00,1375,whatsapp-marketing-2027-01.csv
+France,2027-01-01,0.0859,1000,85.90,100.00,185.90,10.00,19,whatsapp-marketing-2027-01.csv
+France,2027-01-01,0.0859,10000,859.00,100.00,959.00,10.00,96,whatsapp-marketing-2027-01.csv
+France,2027-01-01,0.0859,100000,8590.00,100.00,8690.00,10.00,869,whatsapp-marketing-2027-01.csv
+Spain,2027-01-01,0.0707,1000,70.70,100.00,170.70,10.00,18,whatsapp-marketing-2027-01.csv
+Spain,2027-01-01,0.0707,10000,707.00,100.00,807.00,10.00,81,whatsapp-marketing-2027-01.csv
+Spain,2027-01-01,0.0707,100000,7070.00,100.00,7170.00,10.00,717,whatsapp-marketing-2027-01.csv
+Mexico,2027-01-01,0.0397,1000,39.70,100.00,139.70,10.00,14,whatsapp-marketing-2027-01.csv
+Mexico,2027-01-01,0.0397,10000,397.00,100.00,497.00,10.00,50,whatsapp-marketing-2027-01.csv
+Mexico,2027-01-01,0.0397,100000,3970.00,100.00,4070.00,10.00,407,whatsapp-marketing-2027-01.csv
+Brazil,2027-01-01,0.0625,1000,62.50,100.00,162.50,10.00,17,whatsapp-marketing-2027-01.csv
+Brazil,2027-01-01,0.0625,10000,625.00,100.00,725.00,10.00,73,whatsapp-marketing-2027-01.csv
+Brazil,2027-01-01,0.0625,100000,6250.00,100.00,6350.00,10.00,635,whatsapp-marketing-2027-01.csv
+Colombia,2027-01-01,0.0125,1000,12.50,100.00,112.50,10.00,12,whatsapp-marketing-2027-01.csv
+Colombia,2027-01-01,0.0125,10000,125.00,100.00,225.00,10.00,23,whatsapp-marketing-2027-01.csv
+Colombia,2027-01-01,0.0125,100000,1250.00,100.00,1350.00,10.00,135,whatsapp-marketing-2027-01.csv
