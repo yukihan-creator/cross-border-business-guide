@@ -6,6 +6,12 @@ A merchant sending a restock offer needs to prove three things before paying for
 
 **Buyer test** · [How many customers can a sales team contact in one batch?](broadcast-shared-inbox/index.md)
 
+## From audience selection to a repeat order
+
+1. [Compare five WhatsApp broadcast platforms](../../data/whatsapp-broadcast-tools.csv) using vendor documentation and buyer tests.
+2. [Build an eligible audience](audience-segmentation/index.md) and check last-minute exclusions.
+3. [Estimate campaign spend](https://yukihan-creator.github.io/cross-border-business-guide/) and [measure repeat purchase lift](returning-customer-promotions/index.md) against a holdout.
+
 ## Independent studies
 
 1. [Compare WhatsApp blast software](broadcast-software/index.md) — Which WhatsApp bulk messaging tool fits a store with a small sales team?
