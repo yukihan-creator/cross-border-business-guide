@@ -4,6 +4,17 @@
 
 Use these tables to compare WhatsApp Business Solution Provider (BSP) quotes, plan a multi-brand rollout or estimate the cost of a marketing campaign.
 
+## Evidence for buying decisions
+
+| Question | Research | Download |
+| --- | --- | --- |
+| Who responds during a weekend outage? | [Compare WhatsApp BSP support times](../research/whatsapp-api/support/index.md) | [Support plans and incident scope](support-evidence.csv) |
+| Will ownership survive a CRM change? | [Test WhatsApp CRM synchronization](../research/integrations/sync-tests/index.md) | [Five CRM connection paths](whatsapp-crm-integrations.csv) |
+| Can a rep see the corrected order? | [Check AI handoffs after a correction](../research/ai/routing/index.md) | [Five AI workflows](ai-customer-service.csv) |
+| How many extra buyers cover the spend? | [Calculate break-even buyers](../research/marketing/campaign-audit/index.md) | [36 campaign cost scenarios](cost-scenarios.csv) |
+
+Vendor documentation is linked in each evidence row. Tests describe what to verify during a demo. The cost scenarios use the January 2027 rate card with illustrative margins.
+
 ## WhatsApp broadcast software and campaign budgets
 
 [Download the five-platform feature comparison](whatsapp-broadcast-tools.csv) · [Run the segmentation test](../research/marketing/audience-segmentation/index.md) · [Open the calculator](https://yukihan-creator.github.io/cross-border-business-guide/)
