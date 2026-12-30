@@ -4,6 +4,11 @@
 
 A merchant sending a restock offer needs to prove three things before paying for a larger plan. The intended buyers receive the offer, opt-outs stay excluded and the team can connect replies to orders. Give each shortlisted vendor the same trial audience.
 
+## Independent studies
+
+1. [Compare WhatsApp blast software](broadcast-software/index.md) — Which WhatsApp bulk messaging tool fits a store with a small sales team?
+2. [Check consent and audience exclusions](broadcast-risk/index.md) — How can a team reduce the risk of WhatsApp restrictions?
+
 ## What to check
 
 | Decision | Test | Evidence |
