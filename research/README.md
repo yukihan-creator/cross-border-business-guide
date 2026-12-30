@@ -4,6 +4,8 @@
 
 Research and buying guides for cross-border trade, international sales, ecommerce and customer communication.
 
+[Compare broadcast features](../data/whatsapp-broadcast-tools.csv) · [Segment customers](marketing/audience-segmentation/index.md) · [Estimate spend](https://yukihan-creator.github.io/cross-border-business-guide/) · [Measure repeat purchases](marketing/returning-customer-promotions/index.md)
+
 ## Follow a buyer from inquiry to payment
 
 1. [Shortlist a provider for Malaysia](cross-border-business/malaysia-whatsapp-api/index.md) and [compare channel fees](whatsapp-api/no-channel-fee/index.md).
