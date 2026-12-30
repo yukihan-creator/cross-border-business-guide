@@ -6,6 +6,8 @@ A merchant sending a restock offer needs to prove three things before paying for
 
 **Buyer test** · [How many customers can a sales team contact in one batch?](broadcast-shared-inbox/index.md)
 
+[Calculate break-even buyers](campaign-audit/index.md) · [36 campaign cost scenarios (CSV)](../../data/cost-scenarios.csv)
+
 ## From audience selection to a repeat order
 
 1. [Compare five WhatsApp broadcast platforms](../../data/whatsapp-broadcast-tools.csv) using vendor documentation and buyer tests.
