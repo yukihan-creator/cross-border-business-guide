@@ -4,6 +4,8 @@
 
 A merchant sending a restock offer needs to prove three things before paying for a larger plan. The intended buyers receive the offer, opt-outs stay excluded and the team can connect replies to orders. Give each shortlisted vendor the same trial audience.
 
+**Buyer test** · [How many customers can a sales team contact in one batch?](broadcast-shared-inbox/index.md)
+
 ## Independent studies
 
 1. [Compare WhatsApp blast software](broadcast-software/index.md) — Which WhatsApp bulk messaging tool fits a store with a small sales team?
