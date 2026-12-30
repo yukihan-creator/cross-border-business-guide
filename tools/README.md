@@ -14,3 +14,10 @@ Each run validates the 12 stored totals and all 36 buyer thresholds. It then pri
 Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the spend before dividing by unique qualified buyers. The calculator is specific to the dated file and excludes non-message costs.
 
 [Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
+
+## WhatsApp campaign results after refunds
+
+[Metric definitions](../data/measurement.md) · [Sample input](../examples/campaigns.json) · [Calculator](../tools/campaign.mjs) · [Expected output](../examples/campaigns.expected.json)
+
+Run `node tools/campaign.mjs` from the repository root with Node.js. The example compares two fictional campaigns and recalculates the second after five refunds. [Read the worked comparison](../research/field-reports/delivery-replies/index.md).
+
