@@ -15,6 +15,12 @@ Use one delivery per buyer. Exclude free deliveries. For mixed markets, add the 
 
 [Expected outputs](../examples/README.md) · [Data definitions](../data/index.md)
 
+## Verify the 36 break-even scenarios
+
+Run `node tools/check-scenarios.mjs` from the repository root with Node.js 18 or newer. The [checker](check-scenarios.mjs) compares [scenario totals](../data/cost-scenarios.csv) with the [January 2027 rate snapshot](../data/whatsapp-marketing-2027-01.csv) and rejects missing or repeated market and volume pairs. It runs locally without fetching updated rates.
+
+[Read the campaign break-even analysis](../research/marketing/campaign-audit/index.md) before substituting your own margin.
+
 ## Online WhatsApp marketing cost calculator
 
 [Open the calculator](https://yukihan-creator.github.io/cross-border-business-guide/) · [View HTML source](../docs/index.html) · [Review the 12 USD presets](../data/whatsapp-marketing-2027-01.csv)
